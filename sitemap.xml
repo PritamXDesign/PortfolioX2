@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://pritamxdesign.in/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://pritamxdesign.in/assets/profile.webp</image:loc>
+      <image:title>Portrait of Pritam Kumar, brand and web designer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pritamxdesign.in/assets/seven-cafe-hero.webp</image:loc>
+      <image:title>Seven: The Café — concept brand and web design by Pritam Kumar</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pritamxdesign.in/assets/dantveda-storefront.webp</image:loc>
+      <image:title>Dantveda Clinic storefront, Ballia — brand identity by Pritam Kumar</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pritamxdesign.in/archive.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pritamxdesign.in/assets/hoarding-mmu-wide.webp</image:loc>
+      <image:title>Sanmat Mobile Medical Unit highway hoarding designed by Pritam Kumar</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pritamxdesign.in/assets/creative-maruti-brezza.webp</image:loc>
+      <image:title>Maruti Suzuki Dasara Brezza campaign creative by Pritam Kumar</image:title>
+    </image:image>
+  </url>
+</urlset>

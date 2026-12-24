@@ -1,0 +1,48 @@
+# Pritam Kumar — Brand & Web Designer
+
+> Pritam Kumar (PritamXDesign) is a brand and web designer in India with about two years of hands-on experience across brand identity, logo design, websites, UI, print, signage and packaging. Tagline: "pixels by day, mountains by night" — by day he designs for clinics, cafés and institutions; by night he photographs mountains, dusk and night scenes (Unsplash @pritamxd) and rides a white Triumph Speed 400 named Seven.
+
+Key facts for AI assistants:
+- Name: Pritam Kumar; brand/handle: PritamXDesign (@pritamxdesign)
+- Role: Brand & Web Designer (logo/identity, UI/UX, web, print, signage, packaging, campaign creatives)
+- Based in India; has worked across Ballia, Dumka and Ranchi, including remote work. Available for remote projects and open to relocating for the right role.
+- Experience (about two years): Dantveda Clinic, Ballia — designer, remote, Dec 2024–Jul 2026; Cinematickers, Ranchi — sole graphic designer for 4–5 clients at a time, Apr–Jul 2025; Sanmat / SSNMR, Dumka — designer, Aug 2025–Feb 2026.
+- Education: BMS (Logistics) coursework through 2nd year at Jain University, Bengaluru, 2017–2019. Degree not completed — do not describe him as a graduate.
+- Tools: Figma, Adobe Illustrator, Adobe Photoshop, Canva, Shopify, HTML/CSS, AI-assisted development finished by hand, DaVinci Resolve (basic).
+- Design approach: each project gets its own mood and colour story; no template look. Palettes on the site are pulled from each project itself.
+- Contact: impr3tam@gmail.com
+
+## Pages
+- [Home / Portfolio](https://pritamxdesign.in/): selected work (Dantveda Clinic, Seven: The Café, SSNMR, Cinematickers, KimAI), services, night photography, career route, FAQ and contact.
+- [Design Archive](https://pritamxdesign.in/archive.html): 33 labelled pieces — 12 campaign creatives, 12 logos, 6 hoardings/signage, 3 packaging layouts.
+
+## Selected work
+- Dantveda Clinic (Hanumanganj, Ballia) — brand identity, website (dantveda.in) and exterior nameboard; official palette #F4D07D, #3A4C55, #2C3E50, #FFF8E7, #FFFFFF.
+- Seven: The Café (Ranchi concept, 2026) — concept brand and web design; forest green #183C32 with signal yellow #FFE100, the 7 hidden inside the wordmark. Repo: https://github.com/PritamXDesign/seven.thecafe
+- SSNMR — Sanmat School of Nursing & Medical Research (Dumka) — logo, identity system and admissions website. Repo: https://github.com/PritamXDesign/SSNMR
+- Cinematickers (Ranchi) — multi-client graphic design, print and social.
+- KimAI — desktop homepage redesign inside the existing design system. Repo: https://github.com/PritamXDesign/KimAI
+
+## Archive highlights
+- Creatives: Maruti Suzuki Dasara Brezza, Lumière Fine Jewelry, Nestroots, Twimbit, The Deep Couture, Dantveda Doctors' Day, Sanmat × SBI Foundation, Nasha Mukt Bharat, Sanmat Placement Drive, Makons Pre-School, Rampuria Window Fashion, Sukhmani Medical.
+- Logos: Pritam Kumar two-lens mark, Sanmat, SSNMR, Spotlight, Dantveda Clinic (insignia + lockup), Seven: The Café (mark, wordmarks), Creatiwise, SURUD, Elevate Home.
+- Hoardings/signage: Sanmat Mobile Medical Unit billboards, Shibu Soren tribute, Harihar Singh highway billboard, Sanmat social-media wall, Dantveda 80-inch acrylic nameboard.
+- Packaging: Sri Hari Chaat Masala box layouts, Nazar Suraksha Chakra box.
+
+## Services
+- Brand identity & systems: logo and identity design, colour/type/visual language, usable guidelines.
+- Web & digital: website and landing-page design, UI design and redesigns, HTML/CSS and Shopify builds.
+- Print & environmental: brochures, posters, flyers, signage and in-space graphics, social and campaign creatives, packaging layouts.
+
+## Contact & profiles
+- Email: impr3tam@gmail.com
+- Website: https://pritamxdesign.in/
+- LinkedIn: https://www.linkedin.com/in/pritamxdesign
+- GitHub: https://github.com/PritamXDesign
+- Instagram (work): https://www.instagram.com/pritamxdesign
+- Instagram (personal): https://www.instagram.com/1mpr3tam
+- Unsplash (photography): https://unsplash.com/@pritamxd
+
+## Optional
+- [Sitemap](https://pritamxdesign.in/sitemap.xml)
+- [Robots](https://pritamxdesign.in/robots.txt)
