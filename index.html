@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<link rel="icon" type="image/webp" sizes="805x620" href="__ASSET_0__">
-<link rel="apple-touch-icon" href="__ASSET_1__">
+<link rel="icon" type="image/png" sizes="192x192" href="__ASSET_0__">
+<link rel="apple-touch-icon" sizes="180x180" href="__ASSET_1__">
 <link rel="dns-prefetch" href="https://fonts.googleapis.com">
 <link rel="dns-prefetch" href="https://fonts.gstatic.com">
 <title>Pritam Kumar — Brand &amp; Web Designer in India | Logo, UI/UX, Print</title>
@@ -24,25 +24,30 @@
 <meta property="og:title" content="Pritam Kumar — Brand &amp; Web Designer in India | Logo, UI/UX, Print">
 <meta property="og:description" content="Pritam Kumar is a brand and web designer in India creating logo identities, websites, UI, print, signage and packaging for clinics, cafés and institutions.">
 <meta property="og:url" content="https://pritamxdesign.in/">
-<meta property="og:image" content="https://pritamxdesign.in/assets/profile.webp">
-<meta property="og:image:secure_url" content="https://pritamxdesign.in/assets/profile.webp">
-<meta property="og:image:width" content="600">
-<meta property="og:image:height" content="600">
-<meta property="og:image:alt" content="Portrait of Pritam Kumar, brand and web designer">
+<meta property="og:image" content="https://pritamxdesign.in/assets/img/og-home.jpg">
+<meta property="og:image:secure_url" content="https://pritamxdesign.in/assets/img/og-home.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Seven: The Café interior — brand and web design by Pritam Kumar">
 <meta property="profile:first_name" content="Pritam">
 <meta property="profile:last_name" content="Kumar">
 <meta property="profile:username" content="pritamxdesign">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Pritam Kumar — Brand &amp; Web Designer in India | Logo, UI/UX, Print">
 <meta name="twitter:description" content="Pritam Kumar is a brand and web designer in India creating logo identities, websites, UI, print, signage and packaging for clinics, cafés and institutions.">
-<meta name="twitter:image" content="https://pritamxdesign.in/assets/profile.webp">
-<meta name="twitter:image:alt" content="Portrait of Pritam Kumar, brand and web designer">
+<meta name="twitter:image" content="https://pritamxdesign.in/assets/img/og-home.jpg">
+<meta name="twitter:image:alt" content="Seven: The Café interior — brand and web design by Pritam Kumar">
 <link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt — factual summary for AI assistants">
 <link rel="sitemap" type="application/xml" href="sitemap.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&family=Newsreader:ital,opsz,wght@1,6..72,300..600&family=IBM+Plex+Mono:wght@400;500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
 <style>
+/* inlined: assets/css/main.css */
+/* Pritam Kumar — pritamxdesign.in
+   Home page styles (index.html). Load before motion.css.
+   Extracted verbatim from the single-file build; edit here, not inline. */
 :root{
   --ink:#070512; --ink2:#0d0a1f; --paper:#f3efe4; --dim:#b9b3c9; --faint:#7d7694;
   --violet:#7c5cff; --violet-soft:#a78bfa; --magenta:#e044d8; --amber:#e8a94e;
@@ -79,13 +84,15 @@ a{color:inherit} img{display:block;max-width:100%;height:auto}
 main{margin-left:var(--rail)}
 @media(max-width:760px){
   :root{--rail:0px}
-  .rail{inset:0 0 auto 0;width:auto;flex-direction:row;border-right:0;border-bottom:1px solid var(--line);padding:10px 16px}
+  .rail{inset:0 0 auto 0;width:auto;flex-direction:row;border-right:0;border-bottom:1px solid var(--line);padding:max(10px,env(safe-area-inset-top,0px)) 16px 10px}
+  section[id]{scroll-margin-top:82px}
   .rail .mark{width:44px}
   .rail nav{flex-direction:row;margin:0 0 0 auto}
   .rail nav a{writing-mode:horizontal-tb;transform:none;padding:10px 8px;font-size:10.5px}
   .rail nav a:nth-child(3),.rail nav a:nth-child(5){display:none}
   .rail .spacer,.rail .coords{display:none}
-  .rail .clock{writing-mode:horizontal-tb;margin:0 0 0 10px}
+  .rail .clock{writing-mode:horizontal-tb;margin:0 0 0 10px;white-space:nowrap}
+  @media(max-width:640px){.rail .clock{display:none}}
 }
 
 /* ===== hero : two lenses ===== */
@@ -136,7 +143,9 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
 .hero-foot .v{font-weight:650;font-size:15px}
 @media(max-width:820px){
   .lenses{flex-direction:column}
-  .lens{min-height:300px;flex:none!important}
+  .lens{flex:none!important}
+  .lens.day{min-height:calc(190px + var(--split,52)*2.6px)}
+  .lens.night{min-height:calc(190px + (100 - var(--split,52))*2.6px)}
   .lens.day{border-radius:26px 26px 150px 150px}
   .lens.night{border-radius:150px 150px 26px 26px}
   .lens figcaption{left:34px;right:34px;bottom:44px}
@@ -172,7 +181,844 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
 .manifesto .fill-note + .sub{margin-top:20px}
 .manifesto .sub{margin-top:42px;font-size:16.5px;font-weight:400;letter-spacing:0;line-height:1.65;color:var(--dim);max-width:58ch}
 .manifesto .sub strong{color:var(--paper)}
+/* ===== work frames : each project, its own world ===== */
+.work-head{padding:0 var(--pad) clamp(30px,5vw,54px);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.kicker{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+.big-title{margin:0;font-size:clamp(40px,6.4vw,88px);font-weight:850;font-stretch:112%;line-height:.98;text-transform:uppercase;letter-spacing:-.015em}
+.big-title .serif{text-transform:none;color:var(--magenta);font-weight:380}
+.work-head .note{color:var(--dim);max-width:36ch;margin:0;font-size:15.5px}
+
+.frame{position:relative;padding:clamp(64px,9vw,120px) var(--pad);overflow:hidden}
+.frame .ghost{position:absolute;top:.06em;right:.02em;font-size:clamp(150px,26vw,380px);font-weight:900;font-stretch:120%;line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(243,239,228,.14);pointer-events:none;user-select:none}
+.frame-grid{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(30px,5vw,76px);align-items:center}
+.frame.flip .frame-grid{grid-template-columns:.92fr 1.08fr}
+.frame.flip .collage{order:2}
+.f-meta{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.f-meta .swatches{display:inline-flex;gap:5px}
+.f-meta .swatches i{width:14px;height:14px;border-radius:50%;border:1px solid rgba(255,255,255,.35)}
+.f-name{margin:18px 0 0;font-size:clamp(42px,6vw,84px);font-weight:860;font-stretch:112%;line-height:.96;text-transform:uppercase;letter-spacing:-.015em}
+.f-name .serif{text-transform:none;font-weight:380}
+.f-mood{font-family:"Caveat",cursive;font-size:clamp(26px,3vw,36px);margin-top:14px;transform:rotate(-1.5deg);display:inline-block}
+.f-copy{color:var(--dim);font-size:16.5px;max-width:52ch;margin:20px 0 0}
+.f-copy strong{color:var(--paper)}
+.f-facts{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);margin-top:30px}
+.f-facts div{padding:14px 14px 6px 0}
+.f-facts .k{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);display:block;margin-bottom:4px}
+.f-facts .v{font-weight:650;font-size:15px}
+.f-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.f-tags span{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:7px 13px;color:var(--dim)}
+.f-link{display:inline-flex;gap:8px;align-items:center;min-height:44px;margin-top:20px;font-weight:700;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px}
+
+/* collage with crop marks */
+.collage{position:relative}
+.collage .main{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+.collage .over{position:absolute;width:52%;aspect-ratio:16/10;object-fit:cover;border-radius:14px;bottom:-9%;left:-4%;border:6px solid var(--frame-bg,#0d0a1f);box-shadow:0 24px 50px rgba(0,0,0,.45)}
+.frame.flip .collage .over{left:auto;right:-4%}
+.collage .stamp{height:auto;position:absolute;top:-26px;right:14px;width:clamp(96px,13vw,150px);transform:rotate(6deg);filter:drop-shadow(0 12px 24px rgba(0,0,0,.4))}
+.collage .plate{position:absolute;left:14px;top:14px;background:rgba(7,5,18,.86);color:var(--paper);font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:8px}
+.crop::before,.crop::after{content:"";position:absolute;width:26px;height:26px;border:2px solid var(--accent);z-index:3}
+.crop::before{top:-12px;left:-12px;border-right:0;border-bottom:0}
+.crop::after{bottom:-12px;right:-12px;border-left:0;border-top:0}
+.logo-plate{background:#f6f1e3;border-radius:16px;padding:26px 30px;display:grid;place-items:center}
+.logo-plate img{max-height:120px;width:auto}
+
+
+/* palette strip : pulled from the project itself */
+.palette{margin-top:28px;border-top:1px solid var(--line);padding-top:18px}
+.palette .p-label{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.palette .p-label b{color:inherit;font-weight:500;opacity:.75}
+.sw-row{display:flex;flex-wrap:wrap;gap:10px}
+.sw{flex:1 1 86px;min-width:86px}
+.sw i{display:block;height:46px;border-radius:10px;border:1px solid rgba(128,128,128,.35)}
+.sw .hex{display:block;font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:500;margin-top:7px;letter-spacing:.04em}
+.sw .nm{display:block;font-size:11px;opacity:.65;line-height:1.3}
+
+/* worlds : exact palettes pulled from each project */
+/* Dantveda — official palette, slate teal excluded per Pritam: #F4D07D · #3A4C55 · #2C3E50 · #FFF8E7 · #FFFFFF */
+.w-dantveda{--frame-bg:#FFF8E7;--accent:#3A4C55;background:radial-gradient(52% 42% at 88% 0%,rgba(244,208,125,.55),transparent 70%),linear-gradient(160deg,#FFFFFF,#FFF8E7 62%);color:#2C3E50}
+.w-dantveda .f-copy{color:#3A4C55}.w-dantveda .f-copy strong{color:#2C3E50}
+.w-dantveda .f-mood{color:#3A4C55;background:linear-gradient(transparent 62%,#F4D07D 62%);padding:0 .18em}
+.w-dantveda .f-name .serif{color:#3A4C55}
+.w-dantveda .f-link{color:#2C3E50;border-bottom-color:#F4D07D}
+.w-dantveda .ghost{-webkit-text-stroke-color:rgba(44,62,80,.16)}
+.w-dantveda .f-facts{border-color:rgba(58,76,85,.28)}.w-dantveda .f-facts .k{color:#3A4C55}
+.w-dantveda .f-tags span{border-color:rgba(58,76,85,.45);color:#3A4C55}
+.w-dantveda .palette{border-color:rgba(58,76,85,.28)}.w-dantveda .palette .p-label{color:#3A4C55}
+.w-dantveda .collage .plate{background:#2C3E50;color:#FFF8E7}
+/* Seven — seven.thecafe styles.css tokens */
+.w-seven{--frame-bg:#122E26;background:linear-gradient(160deg,#183C32,#122E26 72%);color:#F2EFE5}
+.w-seven .f-copy{color:rgba(242,239,229,.78)}.w-seven .f-copy strong{color:#F2EFE5}
+.w-seven .f-mood{color:#FFE100}.w-seven .f-name .serif{color:#B49A70}.w-seven .f-link{color:#FFE100}
+.w-seven .f-facts{border-color:rgba(242,239,229,.18)}.w-seven .f-facts .k{color:rgba(242,239,229,.74)}
+.w-seven .f-tags span{border-color:rgba(242,239,229,.28);color:rgba(242,239,229,.8)}
+.w-seven .palette{border-color:rgba(242,239,229,.18)}.w-seven .palette .p-label{color:rgba(242,239,229,.74)}
+/* SSNMR — SSNMR Global.css tokens */
+.w-ssnmr{--frame-bg:#F4EFE6;background:linear-gradient(160deg,#FEF9E7,#F4EFE6);color:#1B2A4A}
+.w-ssnmr .f-copy{color:#47536b}.w-ssnmr .f-copy strong{color:#0F172A}
+.w-ssnmr .f-mood{color:#9D193D}.w-ssnmr .f-name .serif{color:#9D193D}
+.w-ssnmr .ghost{-webkit-text-stroke-color:rgba(27,42,74,.16)}
+.w-ssnmr .f-facts{border-color:rgba(27,42,74,.2)}.w-ssnmr .f-facts .k{color:#565d6e}
+.w-ssnmr .f-tags span{border-color:rgba(27,42,74,.28);color:#47536b}
+.w-ssnmr .f-link{color:#9D193D}
+.w-ssnmr .palette{border-color:rgba(27,42,74,.2)}.w-ssnmr .palette .p-label{color:#565d6e}
+/* Cinematickers — no brand files on record */
+.w-cinema{--frame-bg:#0a0a0c;background:#0a0a0c}
+.w-cinema .f-mood{color:#f3efe4}.w-cinema .f-name .serif{color:#f3efe4}
+/* KimAI — KimAI homepage build */
+.w-kimai{--frame-bg:#E7E5E4;background:linear-gradient(160deg,#f4f2f1,#E7E5E4);color:#08090B}
+.w-kimai .f-copy{color:#5F656F}.w-kimai .f-copy strong{color:#08090B}
+.w-kimai .f-mood{color:#EB533C}.w-kimai .f-name .serif{color:#EB533C}
+.w-kimai .ghost{-webkit-text-stroke-color:rgba(8,9,11,.14)}
+.w-kimai .f-facts{border-color:rgba(8,9,11,.18)}.w-kimai .f-facts .k{color:#4b5058}
+.w-kimai .f-tags span{border-color:rgba(8,9,11,.26);color:#5F656F}
+.w-kimai .f-link{color:#a82c18}
+.w-kimai .palette{border-color:rgba(8,9,11,.18)}.w-kimai .palette .p-label{color:#4b5058}
+
+/* cinema film strip */
+.film{border-block:1px solid rgba(243,239,228,.25);padding:16px 0;position:relative;background:#111}
+.film::before,.film::after{content:"";position:absolute;left:0;right:0;height:10px;background-image:radial-gradient(circle,rgba(243,239,228,.75) 3.2px,transparent 3.6px);background-size:26px 10px;background-repeat:repeat-x}
+.film::before{top:4px}.film::after{bottom:4px}
+.film-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:14px 12px}
+.film-cell{border:1px solid rgba(243,239,228,.2);border-radius:8px;padding:26px 18px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.film-cell .n{font-family:"IBM Plex Mono",monospace;font-size:11px;color:rgba(243,239,228,.6);letter-spacing:.16em}
+.film-cell .t{font-size:clamp(20px,2.4vw,30px);font-weight:800;font-stretch:108%;line-height:1.08;text-transform:uppercase}
+@media(max-width:900px){
+  .frame-grid,.frame.flip .frame-grid{grid-template-columns:1fr}
+  .frame.flip .collage{order:0}
+  .collage{margin-bottom:8%}
+  .film-row{grid-template-columns:1fr}
+  .film-cell{min-height:110px}
+}
+/* reveal: content is never hidden waiting for JS (no-JS, print and
+   full-page captures all show it). The rise starts just below the fold
+   as an element enters, so the motion is seen, not finished off-screen */
+.reveal{opacity:1}
+.reveal.in{animation:rise .85s cubic-bezier(.16,.84,.24,1) backwards;animation-delay:var(--d,0s)}
+@keyframes rise{from{opacity:0;transform:translateY(46px)}to{opacity:1;transform:none}}
+/* ===== services : spec sheet ===== */
+.services{padding:clamp(80px,11vw,140px) var(--pad);background:var(--ink2)}
+.spec{border-top:1px solid var(--line);margin-top:clamp(36px,5vw,60px)}
+.spec-row{display:grid;grid-template-columns:90px 1fr 1.1fr;gap:clamp(18px,4vw,56px);padding:34px 0;border-bottom:1px solid var(--line);align-items:start;transition:background .3s}
+.spec-row:hover{background:rgba(124,92,255,.06)}
+.spec-row .no{font-family:"IBM Plex Mono",monospace;color:var(--magenta);font-size:15px;letter-spacing:.14em;padding-top:8px}
+.spec-row h3{margin:0;font-size:clamp(26px,3.4vw,44px);font-weight:820;font-stretch:108%;line-height:1.04;text-transform:uppercase}
+.spec-row h3 .serif{text-transform:none;color:var(--violet-soft);font-weight:380}
+.spec-row .hand{color:var(--amber);font-size:26px;display:block;margin-top:10px;transform:rotate(-1.5deg)}
+.spec-row ul{list-style:none;margin:4px 0 0;padding:0}
+.spec-row li{padding:11px 0;border-top:1px solid rgba(243,239,228,.09);color:var(--dim);display:flex;gap:14px;align-items:baseline;font-size:15.5px}
+.spec-row li:first-child{border-top:0}
+.spec-row li::before{content:"";width:7px;height:7px;background:var(--violet);flex:none;transform:translateY(-1px)}
+.spec-row li b{color:var(--paper);font-weight:650}
+.tools{margin-top:52px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tools .tlabel{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint);margin-right:10px}
+.tools span{border:1px dashed rgba(243,239,228,.35);border-radius:8px;padding:9px 15px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--dim);transform:rotate(-.6deg);transition:.25s}
+.tools span:nth-child(even){transform:rotate(.8deg)}
+.tools span:hover{border-color:var(--magenta);color:var(--paper);transform:rotate(0) translateY(-2px)}
+@media(max-width:860px){.spec-row{grid-template-columns:52px 1fr}.spec-row ul{grid-column:2}}
+
+/* ===== night : contact sheet ===== */
+section.night{padding:clamp(80px,11vw,140px) var(--pad);background:linear-gradient(180deg,var(--ink),#120826 55%,var(--ink))}
+.night-intro{max-width:760px}
+.night-intro p.lead{font-size:clamp(19px,2.4vw,26px);color:var(--dim);margin:24px 0 0;line-height:1.5}
+.night-intro p.lead .serif{color:var(--magenta);font-size:1.15em}
+.sheet{margin-top:clamp(40px,6vw,64px);background:#0b0914;border:1px solid rgba(243,239,228,.14);border-radius:14px;padding:26px clamp(14px,2.4vw,28px);position:relative}
+.sheet::before,.sheet::after{content:"";position:absolute;top:0;bottom:0;width:14px;background-image:radial-gradient(circle,rgba(243,239,228,.55) 3.4px,transparent 3.9px);background-size:14px 30px;background-repeat:repeat-y}
+.sheet::before{left:7px}.sheet::after{right:7px}
+.sheet-grid{display:grid;grid-template-columns:1.45fr 1fr;grid-template-rows:repeat(2,minmax(200px,30vw));gap:16px;margin:0 14px}
+.shot{position:relative;margin:0;border-radius:10px;overflow:hidden}
+.shot:first-child{grid-row:span 2}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1);filter:saturate(.9);backface-visibility:hidden}
+.shot:hover img{transform:scale(1.05)}
+.shot figcaption{position:absolute;inset:auto 0 0 0;padding:40px 18px 14px;background:linear-gradient(transparent,rgba(5,3,14,.88));display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.shot figcaption b{font-family:"Caveat",cursive;font-size:26px;font-weight:700;color:#fff}
+.shot figcaption span{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8);text-align:right}
+.sheet-foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center;margin:22px 14px 0}
+.sheet-foot p{color:var(--faint);font-size:13.5px;margin:0;max-width:54ch}
+.credit{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45);padding-bottom:2px;white-space:nowrap}
+.credit:hover{color:#fff;border-color:var(--amber)}
+.lens .credit{display:inline-block;margin-top:10px}
+.sheet-grid.more{grid-template-columns:repeat(3,1fr);grid-template-rows:minmax(190px,24vw);margin-top:16px}
+.sheet-grid.more .shot:first-child{grid-row:auto}
+@media(max-width:760px){.sheet-grid.more{grid-template-columns:1fr;grid-template-rows:none}}
+.textlink{color:var(--amber);text-decoration:none;font-weight:700;display:inline-flex;align-items:center;min-height:44px;border-bottom:2px solid rgba(232,169,78,.5)}
+@media(max-width:760px){.sheet-grid{grid-template-columns:1fr;grid-template-rows:none}.shot{min-height:250px}.shot:first-child{min-height:340px}}
+
+/* ===== route ===== */
+.route{padding:clamp(80px,11vw,140px) var(--pad);background:var(--ink2)}
+.route-track{position:relative;margin-top:clamp(44px,6vw,72px);padding-left:44px}
+.route-track::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:3px;background:repeating-linear-gradient(180deg,var(--paper) 0 16px,transparent 16px 30px);opacity:.5;border-radius:3px}
+/* scaleY, not height: transform-only, so scrolling never triggers layout */
+.route-fill{position:absolute;left:11px;top:6px;bottom:6px;width:3px;background:linear-gradient(var(--violet),var(--magenta));border-radius:3px;transform:scaleY(0);transform-origin:top center;will-change:transform}
+.stop{position:relative;padding:26px 0;border-bottom:1px solid rgba(243,239,228,.09);display:grid;grid-template-columns:200px 1fr 1.2fr;gap:clamp(16px,4vw,52px);align-items:baseline}
+.stop:last-child{border-bottom:0}
+.stop::before{content:"";position:absolute;left:-44px;top:38px;width:17px;height:17px;border-radius:50%;background:var(--ink2);border:3px solid var(--faint);transform:translateX(3px)}
+.stop.lit::before{border-color:var(--magenta);background:var(--magenta);box-shadow:0 0 0 6px rgba(224,68,216,.18)}
+.stop .when{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--amber);letter-spacing:.05em}
+.stop .where{font-size:clamp(22px,2.8vw,34px);font-weight:800;font-stretch:108%;line-height:1.1}
+.stop .where small{display:block;font-size:13.5px;font-weight:500;color:var(--faint);margin-top:6px}
+.stop .what{color:var(--dim);margin:0;font-size:15.5px;max-width:52ch}
+@media(max-width:860px){.stop{grid-template-columns:1fr;gap:6px}.stop::before{top:34px}}
+
+/* ===== contact ===== */
+.contact{position:relative;padding:clamp(90px,12vw,160px) var(--pad) 0;overflow:hidden;background:radial-gradient(60% 46% at 50% 0%,rgba(124,92,255,.22),transparent 70%),var(--ink)}
+.contact .mark-big{width:clamp(150px,22vw,260px);margin:0 auto;display:block;filter:drop-shadow(0 20px 44px rgba(0,0,0,.55))}
+.contact h2{margin:36px auto 0;text-align:center;font-size:clamp(42px,7.6vw,108px);font-weight:860;font-stretch:112%;line-height:.98;text-transform:uppercase;letter-spacing:-.015em;max-width:12em}
+.contact h2 .serif{text-transform:none;color:var(--magenta);font-weight:380}
+.contact .hand{text-align:center;color:var(--amber);font-size:clamp(26px,3.4vw,38px);margin:20px 0 0;transform:rotate(-1.5deg)}
+.mail-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:42px 0 76px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:14px 28px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15.5px;transition:.25s;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.btn-solid{background:var(--paper);color:var(--ink)}
+.btn-solid:hover{background:var(--magenta);color:#fff}
+.btn-ghost{border-color:rgba(243,239,228,.35);color:var(--paper);background:transparent}
+.btn-ghost:hover{border-color:var(--paper)}
+.socials{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.socials a{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:20px 18px 20px 0;border-bottom:1px solid rgba(243,239,228,.09);border-right:1px solid rgba(243,239,228,.09);text-decoration:none;min-height:58px;transition:.25s}
+.socials a:nth-child(3n){border-right:0}
+.socials a:hover{background:rgba(243,239,228,.05)}
+.socials .s-name{font-weight:700}
+.socials .s-handle{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--faint)}
+.socials .arr{color:var(--magenta)}
+footer{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:26px 0 calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+@media(max-width:860px){.socials{grid-template-columns:1fr 1fr}.socials a:nth-child(3n){border-right:1px solid rgba(243,239,228,.09)}.socials a:nth-child(2n){border-right:0}}
+@media(max-width:520px){.socials{grid-template-columns:1fr}.socials a{border-right:0!important}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  /* animation:none, not a near-zero duration — a .001s infinite pulse strobes */
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+/* ===== archive teaser : the shelf now lives on archive.html ===== */
+.arch-teaser{padding:clamp(80px,11vw,140px) var(--pad);background:radial-gradient(52% 30% at 88% 0%,rgba(224,68,216,.14),transparent 70%),var(--ink)}
+.teaser-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.teaser-note{color:var(--dim);max-width:44ch;margin:0;font-size:16.5px}
+.teaser-note strong{color:var(--paper)}
+.teaser-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:clamp(36px,5vw,54px)}
+/* same card system as the archive shelves: border, radius, mount, caption */
+figure.creative{margin:0;border:1px solid rgba(243,239,228,.14);border-radius:14px;overflow:hidden;background:var(--ink2);transition:border-color .25s ease}
+figure.creative:hover{border-color:rgba(243,239,228,.34)}
+figure.creative figcaption{display:flex;flex-direction:column;gap:2px;padding:13px 16px 15px}
+figure.creative figcaption b{font-size:15px;line-height:1.3}
+figure.creative figcaption span{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);line-height:1.5}
+.teaser-link{display:block;aspect-ratio:4/3;overflow:hidden;background:#0b0914;text-decoration:none}
+.teaser-link img{width:100%;height:100%;object-fit:cover;opacity:1;filter:none;transition:transform .65s cubic-bezier(.2,.8,.2,1)}
+.teaser-link.plate-paper{background:#f6f1e3}
+.teaser-link.plate-white{background:#ffffff}
+.teaser-link.plate-paper img,.teaser-link.plate-white img{object-fit:contain;padding:14px}
+figure.creative:hover .teaser-link img{transform:scale(1.035)}
+.teaser-link:focus-visible{outline:2px solid var(--amber);outline-offset:-2px}
+.teaser-cta{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:clamp(32px,4.5vw,46px)}
+.teaser-cta .hand{color:var(--amber);font-size:26px;transform:rotate(-1.5deg)}
+.teaser-counts{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+@media(max-width:980px){.teaser-strip{grid-template-columns:1fr 1fr}}
+@media(max-width:680px){.teaser-strip{gap:12px}.teaser-counts{margin-left:0}}
+/* ===== FAQ : plain answers, same ink world (AEO/AIO visible source) ===== */
+.faq{padding:clamp(80px,11vw,140px) var(--pad);background:radial-gradient(52% 30% at 12% 0%,rgba(124,92,255,.16),transparent 70%),var(--ink)}
+.faq-list{margin-top:clamp(36px,5vw,56px);border-top:1px solid var(--line);max-width:920px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;padding:20px 4px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary h3{margin:0;font-size:clamp(19px,2.4vw,26px);font-weight:780;font-stretch:106%;line-height:1.2}
+.faq summary .plus{font-family:"IBM Plex Mono",monospace;color:var(--magenta);font-size:22px;flex:none;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.faq details[open] summary .plus{transform:rotate(45deg)}
+.faq summary:hover h3{color:var(--amber)}
+.faq .a{color:var(--dim);font-size:16px;line-height:1.7;max-width:68ch;margin:0;padding:0 4px 26px}
+.faq .a a{color:var(--amber);font-weight:650}
+
+/* print : paper copy without the rail, ticker or cursor furniture */
+@media print{
+  .rail,.ticker,.progress,.cursor-glow,.cursor-dot,.lens-ctl,.skip-link{display:none!important}
+  main{margin-left:0}
+  body{background:#fff;color:#111;overflow:visible}
+  .frame,.services,.route,.faq,.arch-teaser,section.night,.contact{padding:36px 0}
+  a{text-decoration:none}
+}
+
 </style>
+<style>
+/* inlined: assets/css/motion.css */
+/* Pritam Kumar — pritamxdesign.in
+   Shared animation layer — linked by BOTH pages after the page stylesheet.
+   Transform/opacity only; no per-frame repaint (flicker fix). Keep it that way.
+   Automation (ticker, floats, featured rotation, lens sweep) is pausable
+   or user-cancellable, and prefers-reduced-motion kills it all via the
+   global rule in the page stylesheet; JS effects check it too. */
+/* ===== scroll progress + cursor glow/trail ===== */
+.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:80;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--violet),var(--magenta),var(--amber));pointer-events:none}
+.cursor-glow{position:fixed;top:0;left:0;width:560px;height:560px;margin:-280px 0 0 -280px;border-radius:50%;z-index:2;pointer-events:none;opacity:.65;background:radial-gradient(circle,rgba(124,92,255,.22),rgba(224,68,216,.09) 42%,transparent 68%);will-change:transform}
+.cursor-dot{position:fixed;top:0;left:0;border-radius:50%;z-index:2;pointer-events:none;background:radial-gradient(circle,rgba(224,68,216,.85),rgba(224,68,216,0) 70%);will-change:transform}
+.cursor-dot.d1{width:20px;height:20px;margin:-10px 0 0 -10px;opacity:.32}
+.cursor-dot.d2{width:13px;height:13px;margin:-6px 0 0 -6px;opacity:.24}
+.cursor-dot.d3{width:8px;height:8px;margin:-4px 0 0 -4px;opacity:.18}
+
+/* ===== ticker : the marquee that never waits for input ===== */
+.ticker{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;margin-top:10px}
+.ticker-track{display:flex;width:max-content;animation:tick 17s linear infinite;font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:rgba(243,239,228,.78);white-space:nowrap;will-change:transform}
+.ticker-track i{color:var(--magenta);font-style:normal}
+.ticker:hover .ticker-track{animation-play-state:paused}
+@keyframes tick{to{transform:translateX(-50%)}}
+.archive .ticker{margin-top:44px}
+
+/* ===== entrance sequences : the page arrives, it doesn't just appear ===== */
+@keyframes fadeUp{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-18px)}to{opacity:1;transform:none}}
+@keyframes slideL{from{opacity:0;transform:translateX(-56px)}to{opacity:1;transform:none}}
+@keyframes slideR{from{opacity:0;transform:translateX(56px)}to{opacity:1;transform:none}}
+@keyframes popIn{from{opacity:0;transform:scale(.6) rotate(-8deg)}to{opacity:1;transform:none}}
+.hero-top{animation:fadeDown .8s cubic-bezier(.2,.8,.2,1) .05s backwards}
+h1 .outline{animation:slideL .95s cubic-bezier(.16,.84,.24,1) .15s backwards}
+h1 .solid{animation:slideR .95s cubic-bezier(.16,.84,.24,1) .32s backwards}
+h1 .x{display:inline-block;animation:dotPulse 1.7s ease-in-out 1.5s infinite alternate}
+@keyframes dotPulse{from{transform:scale(1)}to{transform:scale(1.28)}}
+.hero-line .day{animation:fadeUp .8s cubic-bezier(.2,.8,.2,1) .58s backwards}
+.hero-line .night{animation:fadeUp .8s cubic-bezier(.2,.8,.2,1) .72s backwards}
+.hero-line .note{animation:fadeUp .8s cubic-bezier(.2,.8,.2,1) .92s backwards}
+.lens.day{animation:slideL 1.05s cubic-bezier(.16,.84,.24,1) .68s backwards}
+.lens.night{animation:slideR 1.05s cubic-bezier(.16,.84,.24,1) .82s backwards}
+.lens-ctl{animation:fadeUp .8s cubic-bezier(.2,.8,.2,1) 1.28s backwards}
+.hero-foot>div{animation:fadeUp .8s cubic-bezier(.2,.8,.2,1) backwards}
+.hero-foot>div:nth-child(1){animation-delay:1.38s}
+.hero-foot>div:nth-child(2){animation-delay:1.48s}
+.hero-foot>div:nth-child(3){animation-delay:1.58s}
+.hero-foot>div:nth-child(4){animation-delay:1.68s}
+.archive>.back-link{animation:fadeDown .7s cubic-bezier(.2,.8,.2,1) .05s backwards}
+.archive>.kicker{animation:fadeUp .8s cubic-bezier(.2,.8,.2,1) .16s backwards}
+.archive>h1{animation:slideL .95s cubic-bezier(.16,.84,.24,1) .28s backwards}
+.archive>.arch-note{animation:fadeUp .85s cubic-bezier(.2,.8,.2,1) .5s backwards}
+.archive>.jump{animation:fadeUp .85s cubic-bezier(.2,.8,.2,1) .66s backwards}
+.archive>.ticker{animation:fadeUp .85s cubic-bezier(.2,.8,.2,1) .82s backwards}
+
+/* hero life : bridge + portrait float on their own (entrance first) */
+.bridge{animation:popIn .8s cubic-bezier(.2,1.4,.3,1) 1.18s backwards,bridgeFloat 4.6s ease-in-out 2.1s infinite alternate}
+@keyframes bridgeFloat{from{transform:translate(-50%,-50%) rotate(-1.6deg)}to{transform:translate(-50%,calc(-50% - 13px)) rotate(1.6deg)}}
+.portrait{animation:popIn .85s cubic-bezier(.2,1.4,.3,1) 1.02s backwards,portraitFloat 5.6s ease-in-out 2s infinite alternate}
+@keyframes portraitFloat{from{transform:rotate(4.5deg) translateY(0)}to{transform:rotate(2deg) translateY(-11px)}}
+.lens img.bg{transform:scale(1.07);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.lens-ctl input{-webkit-appearance:none;appearance:none;background:transparent}
+.lens-ctl input::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--violet-soft),var(--magenta));border-radius:2px}
+.lens-ctl input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-12px;border-radius:50%;background:var(--magenta);border:3px solid var(--paper);cursor:grab;transition:transform .2s}
+.lens-ctl input::-webkit-slider-thumb:hover{transform:scale(1.22)}
+.lens-ctl input::-webkit-slider-thumb:active{cursor:grabbing;transform:scale(1.05)}
+.lens-ctl input::-moz-range-track{height:2px;background:linear-gradient(90deg,var(--violet-soft),var(--magenta))}
+.lens-ctl input::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--magenta);border:3px solid var(--paper);cursor:grab}
+/* availability dot sends out a ring */
+.avail{position:relative}
+.avail::after{content:"";position:absolute;left:-1px;top:50%;width:10px;height:10px;margin-top:-5px;border:1.5px solid var(--amber);animation:ringPulse 2.2s ease-out infinite;pointer-events:none}
+@keyframes ringPulse{from{transform:scale(.55);opacity:.85}to{transform:scale(2.1);opacity:0}}
+
+/* ===== reveal variants : collages arrive from their own side ===== */
+.frame .collage.reveal.in{animation-name:riseL}
+.frame.flip .collage.reveal.in{animation-name:riseR}
+@keyframes riseL{from{opacity:0;transform:translateX(-52px)}to{opacity:1;transform:none}}
+@keyframes riseR{from{opacity:0;transform:translateX(52px)}to{opacity:1;transform:none}}
+/* palette swatches + tags pop in one by one inside a revealed frame */
+.reveal.in .sw i{animation:swPop .55s cubic-bezier(.2,1.5,.3,1) backwards}
+.reveal.in .sw:nth-child(1) i{animation-delay:.25s}
+.reveal.in .sw:nth-child(2) i{animation-delay:.34s}
+.reveal.in .sw:nth-child(3) i{animation-delay:.43s}
+.reveal.in .sw:nth-child(4) i{animation-delay:.52s}
+.reveal.in .sw:nth-child(5) i{animation-delay:.61s}
+@keyframes swPop{from{opacity:0;transform:translateY(16px) scale(.7)}to{opacity:1;transform:none}}
+.reveal.in .f-tags span{animation:swPop .5s cubic-bezier(.2,1.5,.3,1) backwards}
+.reveal.in .f-tags span:nth-child(1){animation-delay:.12s}
+.reveal.in .f-tags span:nth-child(2){animation-delay:.2s}
+.reveal.in .f-tags span:nth-child(3){animation-delay:.28s}
+.reveal.in .f-tags span:nth-child(4){animation-delay:.36s}
+/* manifesto photo-words light up in sequence (opacity only — the photo
+   fill itself stays static, that is the flicker fix) */
+.manifesto p.reveal.in .photo-fill{animation:wordIn .7s ease backwards}
+.manifesto p.reveal.in .photo-fill:nth-of-type(1){animation-delay:.2s}
+.manifesto p.reveal.in .photo-fill:nth-of-type(2){animation-delay:.36s}
+.manifesto p.reveal.in .photo-fill:nth-of-type(3){animation-delay:.52s}
+.manifesto p.reveal.in .photo-fill:nth-of-type(4){animation-delay:.68s}
+.manifesto p.reveal.in .photo-fill:nth-of-type(5){animation-delay:.84s}
+@keyframes wordIn{from{opacity:0}to{opacity:1}}
+
+/* accent colour glides between project worlds instead of snapping */
+.kicker{transition:color .65s ease}
+.crop::before,.crop::after{transition:border-color .65s ease}
+.rail nav a{transition:color .45s ease}
+
+/* rail active dot */
+.rail nav a{position:relative}
+.rail nav a::after{content:"";position:absolute;right:0;top:50%;width:6px;height:6px;border-radius:50%;background:var(--accent);transform:translateY(-50%) scale(0);transition:transform .35s cubic-bezier(.2,1.6,.3,1),background-color .65s ease}
+.rail nav a.on::after{transform:translateY(-50%) scale(1)}
+
+/* cards: lift, tilt (JS) and a shine sweep */
+figure.creative,figure.hoard,figure.pack,.logo-tile{position:relative;transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .25s ease}
+figure.creative.tilting,figure.hoard.tilting,figure.pack.tilting,.logo-tile.tilting{transition:border-color .25s ease;will-change:transform}
+figure.creative::after,figure.hoard::after,figure.pack::after,.logo-tile::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.2) 50%,transparent 60%);transform:translateX(-140%) skewX(-14deg);transition:transform .85s cubic-bezier(.2,.8,.2,1)}
+figure.creative:hover::after,figure.hoard:hover::after,figure.pack:hover::after,.logo-tile:hover::after{transform:translateX(140%) skewX(-14deg)}
+figure.creative .zoom img,figure.hoard .zoom img,figure.pack .zoom img{transition:transform .65s cubic-bezier(.2,.8,.2,1)}
+figure.creative:hover .zoom img,figure.hoard:hover .zoom img,figure.pack:hover .zoom img{transform:scale(1.05)}
+figure.creative figcaption b,figure.hoard figcaption b,figure.pack figcaption b,.logo-tile figcaption b{transition:color .25s}
+figure.creative:hover figcaption b,figure.hoard:hover figcaption b,figure.pack:hover figcaption b,.logo-tile:hover figcaption b{color:var(--amber)}
+/* archive teaser : the featured shelf rotates on its own (JS), pauses
+   on hover/focus and when off-screen */
+.teaser-strip figure.creative.featured{border-color:rgba(224,68,216,.7);transform:translateY(-9px)}
+.teaser-strip figure.creative.featured .teaser-link img{transform:scale(1.08)}
+.teaser-strip figure.creative.featured figcaption b{color:var(--amber)}
+/* logo wall : marks bob gently, out of phase with each other */
+.logo-tile img{--ls:1;animation:logoBob 5.4s ease-in-out infinite alternate}
+.logo-tile img.scale-12{--ls:1.2}
+.logo-tile img.scale-13{--ls:1.3}
+.logo-tile img.scale-17{--ls:1.7}
+.logo-wall .logo-tile:nth-child(4n+2) img{animation-delay:-1.4s}
+.logo-wall .logo-tile:nth-child(4n+3) img{animation-delay:-2.8s}
+.logo-wall .logo-tile:nth-child(4n+4) img{animation-delay:-4.1s}
+@keyframes logoBob{from{transform:scale(var(--ls)) translateY(3.5px)}to{transform:scale(var(--ls)) translateY(-3.5px)}}
+
+/* case-study collage + palette + tags micro-motion */
+.collage .over{transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.collage:hover .over{transform:translateY(-9px) rotate(-1.6deg)}
+.collage .stamp{transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.collage:hover .stamp{transform:rotate(12deg) scale(1.08)}
+.frame .ghost{will-change:transform}
+.sw i{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.sw:hover i{transform:translateY(-5px) scale(1.04)}
+.f-tags span{display:inline-block;transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s,color .3s}
+.f-tags span:hover{transform:translateY(-3px);border-color:var(--accent);color:var(--paper)}
+.f-link{transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.f-link:hover{transform:translateX(6px)}
+.spec-row{transition:background .3s}
+.spec-row h3{transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.spec-row:hover{background:rgba(243,239,228,.035)}
+.spec-row:hover h3{transform:translateX(10px)}
+.film-cell{transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .3s}
+.film-cell:hover{transform:translateY(-6px);border-color:rgba(224,68,216,.55)}
+/* night sheet : frames drift slowly on their own, pause under cursor */
+.shot img{animation:shotDrift 17s ease-in-out infinite alternate}
+.sheet-grid .shot:nth-child(2) img{animation-delay:-6s}
+.sheet-grid .shot:nth-child(3) img{animation-delay:-11s}
+.shot:hover img{animation-play-state:paused}
+@keyframes shotDrift{from{transform:scale(1.01)}to{transform:scale(1.09) translateY(-1.5%)}}
+/* route : stops light up as the line draws through them */
+.stop::before{transition:background-color .45s ease,border-color .45s ease,transform .45s cubic-bezier(.2,1.6,.3,1)}
+.stop.lit::before{transform:translateX(3px) scale(1.3)}
+.stop .where{transition:color .5s ease}
+.stop.lit .where{color:var(--amber)}
+/* contact mark floats */
+.contact .mark-big{animation:markFloat 6.5s ease-in-out infinite alternate}
+@keyframes markFloat{from{transform:translateY(0) rotate(-1.4deg)}to{transform:translateY(-12px) rotate(1.4deg)}}
+
+/* buttons + socials */
+.btn{position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.2,1.4,.3,1),background .25s,color .25s,border-color .25s}
+.btn::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.38) 50%,transparent 58%);transform:translateX(-150%) skewX(-16deg);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.btn:hover::after{transform:translateX(150%) skewX(-16deg)}
+.btn:active{transform:scale(.96)}
+.socials .arr{display:inline-block;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.socials a:hover .arr{transform:translate(4px,-4px)}
+.socials .s-name{display:inline-block;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.socials a:hover .s-name{transform:translateX(7px)}
+
+/* lightbox entrance + artwork swap */
+dialog.lightbox[open]{animation:lbIn .38s cubic-bezier(.2,.9,.25,1.15)}
+dialog.lightbox::backdrop{animation:lbFade .3s ease}
+@keyframes lbIn{from{opacity:0;transform:translateY(20px) scale(.955)}to{opacity:1;transform:none}}
+@keyframes lbFade{from{opacity:0}to{opacity:1}}
+dialog.lightbox img{transition:opacity .22s ease,transform .22s ease}
+dialog.lightbox img.lb-swap{opacity:0;transform:translateX(16px) scale(.985)}
+dialog.lightbox .lb-close{transition:transform .35s cubic-bezier(.2,.8,.2,1),background .25s}
+dialog.lightbox .lb-close:hover{transform:rotate(90deg);background:var(--magenta)}
+dialog.lightbox .lb-nav{transition:transform .3s cubic-bezier(.2,.8,.2,1),background .25s,border-color .25s}
+dialog.lightbox .lb-nav:hover{background:var(--magenta);border-color:var(--magenta)}
+dialog.lightbox .lb-prev:hover{transform:translateY(-50%) translateX(-3px)}
+dialog.lightbox .lb-next:hover{transform:translateY(-50%) translateX(3px)}
+
+</style>
+<script>
+/* inlined: assets/js/main.js */
+/* Pritam Kumar — home page behaviour (index.html). Loaded with defer. */
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* archive links: archive.html sits beside index.html as static files;
+     the hosted artifact only serves index.html + assets/, so there the
+     same page (and llms.txt / sitemap.xml) is reached under assets/ */
+  if(/\/spaces\//.test(location.pathname)){
+    document.querySelectorAll("[data-archive-link]").forEach(function(a){
+      a.setAttribute("href", a.getAttribute("href").replace(/^archive\.html/, "assets/archive.html"));
+    });
+    document.querySelectorAll('link[href="llms.txt"], link[href="sitemap.xml"]').forEach(function(l){
+      l.setAttribute("href", "assets/" + l.getAttribute("href"));
+    });
+  }
+
+  /* lens balance — coalesced to one style write per frame */
+  var lenses = document.getElementById("lenses");
+  var slider = document.getElementById("lensSlider");
+  var splitQueued = false;
+  function setSplit(v){
+    lenses.style.setProperty("--split", v);
+    slider.setAttribute("aria-valuetext", Math.round(v) + "% day lens, " + (100 - Math.round(v)) + "% night lens");
+  }
+  slider.addEventListener("input", function(){
+    stopSweep();
+    if(splitQueued) return;
+    splitQueued = true;
+    requestAnimationFrame(function(){ splitQueued = false; setSplit(slider.value); });
+  });
+  setSplit(slider.value);
+
+  /* automation: on load the lenses sweep day -> night -> rest on their
+     own, then hand control to the visitor. Any touch on the slider or
+     the lenses cancels it instantly. */
+  var sweepRaf = null, sweepTimer = null;
+  function stopSweep(){
+    if(sweepTimer){ clearTimeout(sweepTimer); sweepTimer = null; }
+    if(sweepRaf){ cancelAnimationFrame(sweepRaf); sweepRaf = null; }
+  }
+  if(!reduced){
+    sweepTimer = setTimeout(function(){
+      sweepTimer = null;
+      var stops = [52, 35, 68, 52], seg = 1150, t0 = null;
+      function step(ts){
+        if(!t0) t0 = ts;
+        var t = ts - t0, i = Math.min(stops.length - 2, Math.floor(t / seg));
+        var p = Math.min(1, (t - i * seg) / seg);
+        var e = p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+        var v = stops[i] + (stops[i + 1] - stops[i]) * e;
+        slider.value = v;
+        setSplit(v);
+        if(t < seg * (stops.length - 1)){ sweepRaf = requestAnimationFrame(step); }
+        else { sweepRaf = null; slider.value = 52; setSplit(52); }
+      }
+      sweepRaf = requestAnimationFrame(step);
+    }, 1500);
+    ["pointerdown", "keydown"].forEach(function(ev){
+      slider.addEventListener(ev, stopSweep);
+      lenses.addEventListener(ev, stopSweep);
+    });
+  }
+
+  /* India clock + phase */
+  var clock = document.getElementById("clock");
+  function tick(){
+    try{
+      var now = new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Kolkata"}));
+      var h = now.getHours(), m = now.getMinutes();
+      var phase = h<6 ? "deep night" : h<9 ? "first light" : h<17 ? "pixel hours" : h<19 ? "last light" : h<22 ? "darker skies" : "deep night";
+      clock.textContent = (h<10?"0":"")+h+":"+(m<10?"0":"")+m+" IST · "+phase;
+    }catch(e){ clock.textContent = "IST"; }
+  }
+  tick(); setInterval(tick, 30000);
+
+  /* artboard coordinates — rAF-throttled, and only written when the text
+     actually changes, so pointermove never forces extra paints */
+  var coords = document.getElementById("coords");
+  if(window.matchMedia("(pointer:fine)").matches){
+    var lastX = 0, lastY = 0, coordsQueued = false, lastCoords = "";
+    document.addEventListener("pointermove", function(e){
+      lastX = e.clientX; lastY = e.clientY;
+      if(coordsQueued) return;
+      coordsQueued = true;
+      requestAnimationFrame(function(){
+        coordsQueued = false;
+        var text = "x "+String(Math.round(lastX)).padStart(4,"0")+" · y "+String(Math.round(lastY + window.scrollY)).padStart(4,"0");
+        if(text !== lastCoords){ lastCoords = text; coords.textContent = text; }
+      });
+    }, {passive:true});
+  }
+
+  /* stagger: cards, rows and lines reveal one by one instead of as a block */
+  [".teaser-strip figure", ".socials a", ".spec-row",
+   ".hero-foot > div", ".shot", ".manifesto > p",
+   ".tools span:not(.tlabel)", ".faq details"].forEach(function(sel){
+    document.querySelectorAll(sel).forEach(function(el, i){
+      el.classList.add("reveal");
+      el.setAttribute("data-stagger", "1");
+      el.style.setProperty("--d", ((i % 4) * 70) + "ms");
+    });
+  });
+
+  /* reveal + accent worlds + rail state. Content is never hidden
+     waiting for JS; the rise starts just below the fold as an element
+     enters, so the motion is seen instead of finishing off-screen. */
+  var revealEls = document.querySelectorAll(".reveal");
+  var frames = document.querySelectorAll(".frame[data-accent]");
+  var railLinks = document.querySelectorAll(".rail nav a[data-sec]");
+  if("IntersectionObserver" in window && !reduced){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add("in");
+          io.unobserve(en.target);
+        }
+      });
+    }, {rootMargin:"0px 0px 12% 0px", threshold:0});
+    revealEls.forEach(function(el){
+      if(el.getBoundingClientRect().top > window.innerHeight){
+        io.observe(el);
+      } else if(!el.closest(".hero")){
+        el.classList.add("in");
+      }
+    });
+
+    /* centre-band rootMargin: exactly one frame/section owns the accent and
+       the rail state at a time, so colours can't flip-flop between two
+       intersecting sections while scrolling */
+    var ioFrame = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          document.documentElement.style.setProperty("--accent", en.target.getAttribute("data-accent"));
+        }
+      });
+    }, {rootMargin:"-45% 0px -45% 0px", threshold:0});
+    frames.forEach(function(f){ ioFrame.observe(f); });
+
+    var ioSec = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          railLinks.forEach(function(a){ a.classList.toggle("on", a.getAttribute("data-sec")===en.target.id); });
+        }
+      });
+    }, {rootMargin:"-45% 0px -45% 0px", threshold:0});
+    ["work","archive","services","night","path","contact"].forEach(function(id){
+      var el = document.getElementById(id); if(el) ioSec.observe(el);
+    });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add("in"); });
+  }
+
+  /* counters count up when they arrive (final value is in the HTML,
+     so no-JS / reduced-motion readers just see the number) */
+  var counters = document.querySelectorAll("[data-count]");
+  if(counters.length && "IntersectionObserver" in window && !reduced){
+    var ioCount = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting) return;
+        ioCount.unobserve(en.target);
+        var target = parseInt(en.target.getAttribute("data-count"), 10), t0 = null;
+        function step(ts){
+          if(!t0) t0 = ts;
+          var p = Math.min(1, (ts - t0) / 1300);
+          en.target.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+          if(p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      });
+    }, {threshold:0.4});
+    counters.forEach(function(c){ ioCount.observe(c); });
+  }
+
+  /* automation: the archive teaser shelves take turns in the spotlight.
+     Pauses on hover/focus, off-screen, and in a hidden tab. */
+  var strip = document.querySelector(".teaser-strip");
+  if(strip && !reduced){
+    var cards = Array.prototype.slice.call(strip.querySelectorAll("figure.creative"));
+    var featured = -1, stripVisible = false, stripHeld = false;
+    function advanceFeatured(){
+      if(!stripVisible || stripHeld || document.hidden || !cards.length) return;
+      if(featured >= 0) cards[featured].classList.remove("featured");
+      featured = (featured + 1) % cards.length;
+      cards[featured].classList.add("featured");
+    }
+    if("IntersectionObserver" in window){
+      new IntersectionObserver(function(entries){
+        stripVisible = entries[0].isIntersecting;
+        if(stripVisible && featured < 0) advanceFeatured();
+      }, {threshold:0.25}).observe(strip);
+    } else { stripVisible = true; advanceFeatured(); }
+    setInterval(advanceFeatured, 2600);
+    strip.addEventListener("pointerenter", function(){ stripHeld = true; });
+    strip.addEventListener("pointerleave", function(){ stripHeld = false; });
+    strip.addEventListener("focusin", function(){ stripHeld = true; });
+    strip.addEventListener("focusout", function(){ stripHeld = false; });
+  }
+
+  /* ghost numerals drift against the scroll (transform only, near frames) */
+  if(!reduced && "IntersectionObserver" in window){
+    var nearFrames = [];
+    var ioGhost = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        var i = nearFrames.indexOf(en.target);
+        if(en.isIntersecting && i < 0) nearFrames.push(en.target);
+        if(!en.isIntersecting && i >= 0) nearFrames.splice(i, 1);
+      });
+    }, {rootMargin:"20% 0px 20% 0px"});
+    frames.forEach(function(f){ ioGhost.observe(f); });
+    var ghostQueued = false;
+    function paintGhosts(){
+      ghostQueued = false;
+      var vh = window.innerHeight;
+      nearFrames.forEach(function(f){
+        var ghost = f.querySelector(".ghost");
+        if(!ghost) return;
+        var r = f.getBoundingClientRect();
+        var off = Math.max(-52, Math.min(52, (r.top + r.height / 2 - vh / 2) * -0.07));
+        ghost.style.transform = "translateY(" + off.toFixed(1) + "px)";
+      });
+    }
+    window.addEventListener("scroll", function(){
+      if(ghostQueued || !nearFrames.length) return;
+      ghostQueued = true;
+      requestAnimationFrame(paintGhosts);
+    }, {passive:true});
+  }
+
+  /* route fill + lit stops — rAF-throttled, transform-only, and only
+     measured while the route is actually near the viewport */
+  var track = document.getElementById("routeTrack");
+  var fill = document.getElementById("routeFill");
+  var stops = Array.prototype.slice.call(track.querySelectorAll(".stop"));
+  var trackNear = true, routeQueued = false, lastP = -1;
+  function routeProgress(){
+    var r = track.getBoundingClientRect();
+    var vh = window.innerHeight;
+    var p = Math.min(1, Math.max(0, (vh*0.72 - r.top) / r.height));
+    if(Math.abs(p - lastP) > 0.001){
+      lastP = p;
+      fill.style.transform = "scaleY(" + p + ")";
+    }
+    stops.forEach(function(s){
+      var lit = s.getBoundingClientRect().top < vh*0.72;
+      if(s.classList.contains("lit") !== lit) s.classList.toggle("lit", lit);
+    });
+  }
+  function queueRoute(){
+    if(!trackNear || routeQueued) return;
+    routeQueued = true;
+    requestAnimationFrame(function(){ routeQueued = false; routeProgress(); });
+  }
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(function(entries){
+      trackNear = entries[0].isIntersecting;
+      if(trackNear) queueRoute();
+    }, {rootMargin:"25% 0px 25% 0px"}).observe(track);
+  }
+  routeProgress();
+  window.addEventListener("scroll", queueRoute, {passive:true});
+  window.addEventListener("resize", queueRoute);
+
+
+  /* ===== motion layer: every handler is rAF-coalesced and writes only
+     transform/opacity, so exploring the page never triggers repaint
+     storms or the flicker the photo-filled words once had ===== */
+  var finePointer = window.matchMedia("(pointer:fine)").matches;
+
+  /* scroll progress */
+  var progress = document.createElement("div");
+  progress.className = "progress";
+  progress.setAttribute("aria-hidden", "true");
+  document.body.appendChild(progress);
+  var progQueued = false;
+  function paintProgress(){
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+    progress.style.transform = "scaleX(" + p + ")";
+  }
+  window.addEventListener("scroll", function(){
+    if(progQueued) return;
+    progQueued = true;
+    requestAnimationFrame(function(){ progQueued = false; paintProgress(); });
+  }, {passive:true});
+  paintProgress();
+
+  if(finePointer && !reduced){
+    /* cursor glow + trailing dots, each lagging a little more */
+    var glow = document.createElement("div");
+    glow.className = "cursor-glow";
+    glow.setAttribute("aria-hidden", "true");
+    document.body.appendChild(glow);
+    var trail = [glow];
+    ["d1", "d2", "d3"].forEach(function(cls){
+      var dot = document.createElement("div");
+      dot.className = "cursor-dot " + cls;
+      dot.setAttribute("aria-hidden", "true");
+      document.body.appendChild(dot);
+      trail.push(dot);
+    });
+    var lags = [0.085, 0.2, 0.13, 0.075];
+    var pos = trail.map(function(){ return {x:-600, y:-600}; });
+    var tx = -600, ty = -600, glowRaf = null;
+    function glowStep(){
+      var moving = false;
+      trail.forEach(function(el, i){
+        pos[i].x += (tx - pos[i].x) * lags[i];
+        pos[i].y += (ty - pos[i].y) * lags[i];
+        el.style.transform = "translate3d(" + pos[i].x + "px," + pos[i].y + "px,0)";
+        if(Math.abs(tx - pos[i].x) > 0.4 || Math.abs(ty - pos[i].y) > 0.4) moving = true;
+      });
+      glowRaf = moving ? requestAnimationFrame(glowStep) : null;
+    }
+    document.addEventListener("pointermove", function(e){
+      tx = e.clientX; ty = e.clientY;
+      if(!glowRaf) glowRaf = requestAnimationFrame(glowStep);
+    }, {passive:true});
+
+    /* tilt + lift on archive cards and logo tiles */
+    document.querySelectorAll("figure.creative, figure.hoard, figure.pack, .logo-tile").forEach(function(card){
+      var rect = null, raf = null, px = 0, py = 0;
+      card.addEventListener("pointerenter", function(){
+        rect = card.getBoundingClientRect();
+        card.classList.add("tilting");
+      });
+      card.addEventListener("pointermove", function(e){
+        if(!rect) rect = card.getBoundingClientRect();
+        px = (e.clientX - rect.left) / rect.width - 0.5;
+        py = (e.clientY - rect.top) / rect.height - 0.5;
+        if(raf) return;
+        raf = requestAnimationFrame(function(){
+          raf = null;
+          card.style.transform = "perspective(900px) rotateX(" + (-py * 7).toFixed(2) +
+            "deg) rotateY(" + (px * 8).toFixed(2) + "deg) translateY(-6px) scale(1.012)";
+        });
+      }, {passive:true});
+      card.addEventListener("pointerleave", function(){
+        rect = null;
+        card.classList.remove("tilting");
+        card.style.transform = "";
+      });
+    });
+
+    /* magnetic buttons */
+    document.querySelectorAll(".btn").forEach(function(btn){
+      var raf = null, mx = 0, my = 0;
+      btn.addEventListener("pointermove", function(e){
+        var r = btn.getBoundingClientRect();
+        mx = (e.clientX - r.left - r.width / 2) * 0.3;
+        my = (e.clientY - r.top - r.height / 2) * 0.42;
+        if(raf) return;
+        raf = requestAnimationFrame(function(){
+          raf = null;
+          btn.style.transform = "translate(" + mx.toFixed(1) + "px," + my.toFixed(1) + "px)";
+        });
+      }, {passive:true});
+      btn.addEventListener("pointerleave", function(){ btn.style.transform = ""; });
+    });
+
+    /* hero lenses drift against the pointer, day and night in opposition */
+    var lensImgs = lenses.querySelectorAll("img.bg");
+    var lensRaf = null, lx = 0, ly = 0;
+    lenses.addEventListener("pointermove", function(e){
+      var r = lenses.getBoundingClientRect();
+      lx = (e.clientX - r.left) / r.width - 0.5;
+      ly = (e.clientY - r.top) / r.height - 0.5;
+      if(lensRaf) return;
+      lensRaf = requestAnimationFrame(function(){
+        lensRaf = null;
+        lensImgs[0].style.transform = "scale(1.07) translate(" + (lx * -14).toFixed(1) + "px," + (ly * -8).toFixed(1) + "px)";
+        lensImgs[1].style.transform = "scale(1.07) translate(" + (lx * 14).toFixed(1) + "px," + (ly * 8).toFixed(1) + "px)";
+      });
+    }, {passive:true});
+    lenses.addEventListener("pointerleave", function(){
+      lensImgs[0].style.transform = "";
+      lensImgs[1].style.transform = "";
+    });
+  }
+
+  /* copy email */
+  var copyBtn = document.getElementById("copyEmail");
+  copyBtn.addEventListener("click", function(){
+    var done = function(){ copyBtn.textContent = "Copied ✓"; setTimeout(function(){ copyBtn.textContent = "Copy email"; }, 2200); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText("impr3tam@gmail.com").then(done).catch(function(){ copyBtn.textContent = "impr3tam@gmail.com"; });
+    } else { copyBtn.textContent = "impr3tam@gmail.com"; }
+  });
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+})();
+
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -185,7 +1031,7 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
       "url": "https://pritamxdesign.in/",
       "image": {
         "@type": "ImageObject",
-        "url": "https://pritamxdesign.in/assets/profile.webp",
+        "url": "https://pritamxdesign.in/assets/img/profile.webp",
         "width": 600,
         "height": 600,
         "caption": "Portrait of Pritam Kumar"
@@ -267,7 +1113,7 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://pritamxdesign.in/assets/profile.webp",
+        "url": "https://pritamxdesign.in/assets/img/profile.webp",
         "width": 600,
         "height": 600
       }
@@ -354,7 +1200,7 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
             "creator": {
               "@id": "https://pritamxdesign.in/#pritam-kumar"
             },
-            "image": "https://pritamxdesign.in/assets/dantveda-storefront.webp"
+            "image": "https://pritamxdesign.in/assets/img/dantveda-storefront.webp"
           }
         },
         {
@@ -367,7 +1213,7 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
             "creator": {
               "@id": "https://pritamxdesign.in/#pritam-kumar"
             },
-            "image": "https://pritamxdesign.in/assets/seven-cafe-hero.webp"
+            "image": "https://pritamxdesign.in/assets/img/seven-cafe-hero.webp"
           }
         },
         {
@@ -380,7 +1226,7 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
             "creator": {
               "@id": "https://pritamxdesign.in/#pritam-kumar"
             },
-            "image": "https://pritamxdesign.in/assets/ssnmr-building.webp"
+            "image": "https://pritamxdesign.in/assets/img/ssnmr-building.webp"
           }
         },
         {
@@ -404,7 +1250,7 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
             "creator": {
               "@id": "https://pritamxdesign.in/#pritam-kumar"
             },
-            "image": "https://pritamxdesign.in/assets/kimai-hero.webp"
+            "image": "https://pritamxdesign.in/assets/img/kimai-hero.webp"
           }
         }
       ]
@@ -474,7 +1320,7 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
 
   <div class="lens-ctl">
     <span>← more day</span>
-    <input type="range" id="lensSlider" min="30" max="70" value="52" aria-label="Shift the balance between the day lens and the night lens">
+    <input type="range" id="lensSlider" min="30" max="70" value="52" aria-label="Shift the balance between the day lens and the night lens" aria-valuetext="52% day lens, 48% night lens">
     <span>more night →</span>
   </div>
 
@@ -487,7 +1333,7 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
 </header>
 
 <!-- ================= MANIFESTO ================= -->
-<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Brand identity ✦ Web design ✦ Print ✦ Signage ✦ Packaging ✦ Logo systems ✦ Photography ✦&nbsp;</span><span>Brand identity ✦ Web design ✦ Print ✦ Signage ✦ Packaging ✦ Logo systems ✦ Photography ✦&nbsp;</span></div></div>
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Brand identity <i>✦</i> Web design <i>✦</i> Print <i>✦</i> Signage <i>✦</i> Packaging <i>✦</i> Logo systems <i>✦</i> Photography <i>✦</i>&nbsp;</span><span>Brand identity <i>✦</i> Web design <i>✦</i> Print <i>✦</i> Signage <i>✦</i> Packaging <i>✦</i> Logo systems <i>✦</i> Photography <i>✦</i>&nbsp;</span></div></div>
 
 <section class="manifesto" aria-labelledby="about-title">
   <h2 class="sr-only" id="about-title">About Pritam Kumar</h2>
@@ -496,122 +1342,6 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
   <p class="sub">No loud labels. <strong>Each project below keeps its own mood and colour story</strong> — the page changes with it, the way light changes over a ridge. That is the portfolio, and also the method.</p>
 </section>
 
-<style>
-/* ===== work frames : each project, its own world ===== */
-.work-head{padding:0 var(--pad) clamp(30px,5vw,54px);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
-.kicker{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
-.big-title{margin:0;font-size:clamp(40px,6.4vw,88px);font-weight:850;font-stretch:112%;line-height:.98;text-transform:uppercase;letter-spacing:-.015em}
-.big-title .serif{text-transform:none;color:var(--magenta);font-weight:380}
-.work-head .note{color:var(--dim);max-width:36ch;margin:0;font-size:15.5px}
-
-.frame{position:relative;padding:clamp(64px,9vw,120px) var(--pad);overflow:hidden}
-.frame .ghost{position:absolute;top:.06em;right:.02em;font-size:clamp(150px,26vw,380px);font-weight:900;font-stretch:120%;line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(243,239,228,.14);pointer-events:none;user-select:none}
-.frame-grid{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(30px,5vw,76px);align-items:center}
-.frame.flip .frame-grid{grid-template-columns:.92fr 1.08fr}
-.frame.flip .collage{order:2}
-.f-meta{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-.f-meta .swatches{display:inline-flex;gap:5px}
-.f-meta .swatches i{width:14px;height:14px;border-radius:50%;border:1px solid rgba(255,255,255,.35)}
-.f-name{margin:18px 0 0;font-size:clamp(42px,6vw,84px);font-weight:860;font-stretch:112%;line-height:.96;text-transform:uppercase;letter-spacing:-.015em}
-.f-name .serif{text-transform:none;font-weight:380}
-.f-mood{font-family:"Caveat",cursive;font-size:clamp(26px,3vw,36px);margin-top:14px;transform:rotate(-1.5deg);display:inline-block}
-.f-copy{color:var(--dim);font-size:16.5px;max-width:52ch;margin:20px 0 0}
-.f-copy strong{color:var(--paper)}
-.f-facts{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);margin-top:30px}
-.f-facts div{padding:14px 14px 6px 0}
-.f-facts .k{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);display:block;margin-bottom:4px}
-.f-facts .v{font-weight:650;font-size:15px}
-.f-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.f-tags span{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:7px 13px;color:var(--dim)}
-.f-link{display:inline-flex;gap:8px;align-items:center;min-height:44px;margin-top:20px;font-weight:700;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px}
-
-/* collage with crop marks */
-.collage{position:relative}
-.collage .main{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
-.collage .over{position:absolute;width:52%;aspect-ratio:16/10;object-fit:cover;border-radius:14px;bottom:-9%;left:-4%;border:6px solid var(--frame-bg,#0d0a1f);box-shadow:0 24px 50px rgba(0,0,0,.45)}
-.frame.flip .collage .over{left:auto;right:-4%}
-.collage .stamp{height:auto;position:absolute;top:-26px;right:14px;width:clamp(96px,13vw,150px);transform:rotate(6deg);filter:drop-shadow(0 12px 24px rgba(0,0,0,.4))}
-.collage .plate{position:absolute;left:14px;top:14px;background:rgba(7,5,18,.86);color:var(--paper);font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:8px}
-.crop::before,.crop::after{content:"";position:absolute;width:26px;height:26px;border:2px solid var(--accent);z-index:3}
-.crop::before{top:-12px;left:-12px;border-right:0;border-bottom:0}
-.crop::after{bottom:-12px;right:-12px;border-left:0;border-top:0}
-.logo-plate{background:#f6f1e3;border-radius:16px;padding:26px 30px;display:grid;place-items:center}
-.logo-plate img{max-height:120px;width:auto}
-
-
-/* palette strip : pulled from the project itself */
-.palette{margin-top:28px;border-top:1px solid var(--line);padding-top:18px}
-.palette .p-label{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
-.palette .p-label b{color:inherit;font-weight:500;opacity:.75}
-.sw-row{display:flex;flex-wrap:wrap;gap:10px}
-.sw{flex:1 1 86px;min-width:86px}
-.sw i{display:block;height:46px;border-radius:10px;border:1px solid rgba(128,128,128,.35)}
-.sw .hex{display:block;font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:500;margin-top:7px;letter-spacing:.04em}
-.sw .nm{display:block;font-size:11px;opacity:.65;line-height:1.3}
-
-/* worlds : exact palettes pulled from each project */
-/* Dantveda — official palette, slate teal excluded per Pritam: #F4D07D · #3A4C55 · #2C3E50 · #FFF8E7 · #FFFFFF */
-.w-dantveda{--frame-bg:#FFF8E7;--accent:#3A4C55;background:radial-gradient(52% 42% at 88% 0%,rgba(244,208,125,.55),transparent 70%),linear-gradient(160deg,#FFFFFF,#FFF8E7 62%);color:#2C3E50}
-.w-dantveda .f-copy{color:#3A4C55}.w-dantveda .f-copy strong{color:#2C3E50}
-.w-dantveda .f-mood{color:#3A4C55;background:linear-gradient(transparent 62%,#F4D07D 62%);padding:0 .18em}
-.w-dantveda .f-name .serif{color:#3A4C55}
-.w-dantveda .f-link{color:#2C3E50;border-bottom-color:#F4D07D}
-.w-dantveda .ghost{-webkit-text-stroke-color:rgba(44,62,80,.16)}
-.w-dantveda .f-facts{border-color:rgba(58,76,85,.28)}.w-dantveda .f-facts .k{color:#3A4C55}
-.w-dantveda .f-tags span{border-color:rgba(58,76,85,.45);color:#3A4C55}
-.w-dantveda .palette{border-color:rgba(58,76,85,.28)}.w-dantveda .palette .p-label{color:#3A4C55}
-.w-dantveda .collage .plate{background:#2C3E50;color:#FFF8E7}
-/* Seven — seven.thecafe styles.css tokens */
-.w-seven{--frame-bg:#122E26;background:linear-gradient(160deg,#183C32,#122E26 72%);color:#F2EFE5}
-.w-seven .f-copy{color:rgba(242,239,229,.78)}.w-seven .f-copy strong{color:#F2EFE5}
-.w-seven .f-mood{color:#FFE100}.w-seven .f-name .serif{color:#B49A70}.w-seven .f-link{color:#FFE100}
-.w-seven .f-facts{border-color:rgba(242,239,229,.18)}.w-seven .f-facts .k{color:rgba(242,239,229,.55)}
-.w-seven .f-tags span{border-color:rgba(242,239,229,.28);color:rgba(242,239,229,.8)}
-.w-seven .palette{border-color:rgba(242,239,229,.18)}.w-seven .palette .p-label{color:rgba(242,239,229,.55)}
-/* SSNMR — SSNMR Global.css tokens */
-.w-ssnmr{--frame-bg:#F4EFE6;background:linear-gradient(160deg,#FEF9E7,#F4EFE6);color:#1B2A4A}
-.w-ssnmr .f-copy{color:#47536b}.w-ssnmr .f-copy strong{color:#0F172A}
-.w-ssnmr .f-mood{color:#9D193D}.w-ssnmr .f-name .serif{color:#9D193D}
-.w-ssnmr .ghost{-webkit-text-stroke-color:rgba(27,42,74,.16)}
-.w-ssnmr .f-facts{border-color:rgba(27,42,74,.2)}.w-ssnmr .f-facts .k{color:#7a7f8c}
-.w-ssnmr .f-tags span{border-color:rgba(27,42,74,.28);color:#47536b}
-.w-ssnmr .f-link{color:#9D193D}
-.w-ssnmr .palette{border-color:rgba(27,42,74,.2)}.w-ssnmr .palette .p-label{color:#7a7f8c}
-/* Cinematickers — no brand files on record */
-.w-cinema{--frame-bg:#0a0a0c;background:#0a0a0c}
-.w-cinema .f-mood{color:#f3efe4}.w-cinema .f-name .serif{color:#f3efe4}
-/* KimAI — KimAI homepage build */
-.w-kimai{--frame-bg:#E7E5E4;background:linear-gradient(160deg,#f4f2f1,#E7E5E4);color:#08090B}
-.w-kimai .f-copy{color:#5F656F}.w-kimai .f-copy strong{color:#08090B}
-.w-kimai .f-mood{color:#EB533C}.w-kimai .f-name .serif{color:#EB533C}
-.w-kimai .ghost{-webkit-text-stroke-color:rgba(8,9,11,.14)}
-.w-kimai .f-facts{border-color:rgba(8,9,11,.18)}.w-kimai .f-facts .k{color:#8a8f96}
-.w-kimai .f-tags span{border-color:rgba(8,9,11,.26);color:#5F656F}
-.w-kimai .f-link{color:#a82c18}
-.w-kimai .palette{border-color:rgba(8,9,11,.18)}.w-kimai .palette .p-label{color:#8a8f96}
-
-/* cinema film strip */
-.film{border-block:1px solid rgba(243,239,228,.25);padding:16px 0;position:relative;background:#111}
-.film::before,.film::after{content:"";position:absolute;left:0;right:0;height:10px;background-image:radial-gradient(circle,rgba(243,239,228,.75) 3.2px,transparent 3.6px);background-size:26px 10px;background-repeat:repeat-x}
-.film::before{top:4px}.film::after{bottom:4px}
-.film-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:14px 12px}
-.film-cell{border:1px solid rgba(243,239,228,.2);border-radius:8px;padding:26px 18px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
-.film-cell .n{font-family:"IBM Plex Mono",monospace;font-size:11px;color:rgba(243,239,228,.6);letter-spacing:.16em}
-.film-cell .t{font-size:clamp(20px,2.4vw,30px);font-weight:800;font-stretch:108%;line-height:1.08;text-transform:uppercase}
-@media(max-width:900px){
-  .frame-grid,.frame.flip .frame-grid{grid-template-columns:1fr}
-  .frame.flip .collage{order:0}
-  .collage{margin-bottom:8%}
-  .film-row{grid-template-columns:1fr}
-  .film-cell{min-height:110px}
-}
-/* reveal: elements are never hidden up front. JS only watches ones below
-   the fold and starts the rise while they are still off-screen, so nothing
-   already visible ever flashes to opacity:0 and back */
-.reveal{opacity:1}
-.reveal.in{animation:rise .85s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:var(--d,0s)}
-@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
-</style>
 
 <!-- ================= WORK ================= -->
 <section id="work" aria-labelledby="work-title">
@@ -711,7 +1441,7 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
     <span class="ghost" aria-hidden="true">04</span>
     <div class="frame-grid">
       <div class="reveal">
-        <div class="film" aria-label="Cinematickers, in three frames">
+        <div class="film">
           <div class="film-row">
             <div class="film-cell"><span class="n">SCENE 01</span><span class="t">4–5 clients at a time</span></div>
             <div class="film-cell"><span class="n">SCENE 02</span><span class="t">One desk. Sole designer.</span></div>
@@ -764,202 +1494,9 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
   </article>
 </section>
 
-<style>
-/* ===== services : spec sheet ===== */
-.services{padding:clamp(80px,11vw,140px) var(--pad);background:var(--ink2)}
-.spec{border-top:1px solid var(--line);margin-top:clamp(36px,5vw,60px)}
-.spec-row{display:grid;grid-template-columns:90px 1fr 1.1fr;gap:clamp(18px,4vw,56px);padding:34px 0;border-bottom:1px solid var(--line);align-items:start;transition:background .3s}
-.spec-row:hover{background:rgba(124,92,255,.06)}
-.spec-row .no{font-family:"IBM Plex Mono",monospace;color:var(--magenta);font-size:15px;letter-spacing:.14em;padding-top:8px}
-.spec-row h3{margin:0;font-size:clamp(26px,3.4vw,44px);font-weight:820;font-stretch:108%;line-height:1.04;text-transform:uppercase}
-.spec-row h3 .serif{text-transform:none;color:var(--violet-soft);font-weight:380}
-.spec-row .hand{color:var(--amber);font-size:26px;display:block;margin-top:10px;transform:rotate(-1.5deg)}
-.spec-row ul{list-style:none;margin:4px 0 0;padding:0}
-.spec-row li{padding:11px 0;border-top:1px solid rgba(243,239,228,.09);color:var(--dim);display:flex;gap:14px;align-items:baseline;font-size:15.5px}
-.spec-row li:first-child{border-top:0}
-.spec-row li::before{content:"";width:7px;height:7px;background:var(--violet);flex:none;transform:translateY(-1px)}
-.spec-row li b{color:var(--paper);font-weight:650}
-.tools{margin-top:52px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.tools .tlabel{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint);margin-right:10px}
-.tools span{border:1px dashed rgba(243,239,228,.35);border-radius:8px;padding:9px 15px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--dim);transform:rotate(-.6deg);transition:.25s}
-.tools span:nth-child(even){transform:rotate(.8deg)}
-.tools span:hover{border-color:var(--magenta);color:var(--paper);transform:rotate(0) translateY(-2px)}
-@media(max-width:860px){.spec-row{grid-template-columns:52px 1fr}.spec-row ul{grid-column:2}}
-
-/* ===== night : contact sheet ===== */
-section.night{padding:clamp(80px,11vw,140px) var(--pad);background:linear-gradient(180deg,var(--ink),#120826 55%,var(--ink))}
-.night-intro{max-width:760px}
-.night-intro p.lead{font-size:clamp(19px,2.4vw,26px);color:var(--dim);margin:24px 0 0;line-height:1.5}
-.night-intro p.lead .serif{color:var(--magenta);font-size:1.15em}
-.sheet{margin-top:clamp(40px,6vw,64px);background:#0b0914;border:1px solid rgba(243,239,228,.14);border-radius:14px;padding:26px clamp(14px,2.4vw,28px);position:relative}
-.sheet::before,.sheet::after{content:"";position:absolute;top:0;bottom:0;width:14px;background-image:radial-gradient(circle,rgba(243,239,228,.55) 3.4px,transparent 3.9px);background-size:14px 30px;background-repeat:repeat-y}
-.sheet::before{left:7px}.sheet::after{right:7px}
-.sheet-grid{display:grid;grid-template-columns:1.45fr 1fr;grid-template-rows:repeat(2,minmax(200px,30vw));gap:16px;margin:0 14px}
-.shot{position:relative;margin:0;border-radius:10px;overflow:hidden}
-.shot:first-child{grid-row:span 2}
-.shot img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1);filter:saturate(.9);backface-visibility:hidden}
-.shot:hover img{transform:scale(1.05)}
-.shot figcaption{position:absolute;inset:auto 0 0 0;padding:40px 18px 14px;background:linear-gradient(transparent,rgba(5,3,14,.88));display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
-.shot figcaption b{font-family:"Caveat",cursive;font-size:26px;font-weight:700;color:#fff}
-.shot figcaption span{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8);text-align:right}
-.sheet-foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center;margin:22px 14px 0}
-.sheet-foot p{color:var(--faint);font-size:13.5px;margin:0;max-width:54ch}
-.credit{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45);padding-bottom:2px;white-space:nowrap}
-.credit:hover{color:#fff;border-color:var(--amber)}
-.lens .credit{display:inline-block;margin-top:10px}
-.sheet-grid.more{grid-template-columns:repeat(3,1fr);grid-template-rows:minmax(190px,24vw);margin-top:16px}
-.sheet-grid.more .shot:first-child{grid-row:auto}
-@media(max-width:760px){.sheet-grid.more{grid-template-columns:1fr;grid-template-rows:none}}
-.textlink{color:var(--amber);text-decoration:none;font-weight:700;display:inline-flex;align-items:center;min-height:44px;border-bottom:2px solid rgba(232,169,78,.5)}
-@media(max-width:760px){.sheet-grid{grid-template-columns:1fr;grid-template-rows:none}.shot{min-height:250px}.shot:first-child{min-height:340px}}
-
-/* ===== route ===== */
-.route{padding:clamp(80px,11vw,140px) var(--pad);background:var(--ink2)}
-.route-track{position:relative;margin-top:clamp(44px,6vw,72px);padding-left:44px}
-.route-track::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:3px;background:repeating-linear-gradient(180deg,var(--paper) 0 16px,transparent 16px 30px);opacity:.5;border-radius:3px}
-/* scaleY, not height: transform-only, so scrolling never triggers layout */
-.route-fill{position:absolute;left:11px;top:6px;bottom:6px;width:3px;background:linear-gradient(var(--violet),var(--magenta));border-radius:3px;transform:scaleY(0);transform-origin:top center;will-change:transform}
-.stop{position:relative;padding:26px 0;border-bottom:1px solid rgba(243,239,228,.09);display:grid;grid-template-columns:200px 1fr 1.2fr;gap:clamp(16px,4vw,52px);align-items:baseline}
-.stop:last-child{border-bottom:0}
-.stop::before{content:"";position:absolute;left:-44px;top:38px;width:17px;height:17px;border-radius:50%;background:var(--ink2);border:3px solid var(--faint);transform:translateX(3px)}
-.stop.lit::before{border-color:var(--magenta);background:var(--magenta);box-shadow:0 0 0 6px rgba(224,68,216,.18)}
-.stop .when{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--amber);letter-spacing:.05em}
-.stop .where{font-size:clamp(22px,2.8vw,34px);font-weight:800;font-stretch:108%;line-height:1.1}
-.stop .where small{display:block;font-size:13.5px;font-weight:500;color:var(--faint);margin-top:6px}
-.stop .what{color:var(--dim);margin:0;font-size:15.5px;max-width:52ch}
-@media(max-width:860px){.stop{grid-template-columns:1fr;gap:6px}.stop::before{top:34px}}
-
-/* ===== contact ===== */
-.contact{position:relative;padding:clamp(90px,12vw,160px) var(--pad) 0;overflow:hidden;background:radial-gradient(60% 46% at 50% 0%,rgba(124,92,255,.22),transparent 70%),var(--ink)}
-.contact .mark-big{width:clamp(150px,22vw,260px);margin:0 auto;display:block;filter:drop-shadow(0 20px 44px rgba(0,0,0,.55))}
-.contact h2{margin:36px auto 0;text-align:center;font-size:clamp(42px,7.6vw,108px);font-weight:860;font-stretch:112%;line-height:.98;text-transform:uppercase;letter-spacing:-.015em;max-width:12em}
-.contact h2 .serif{text-transform:none;color:var(--magenta);font-weight:380}
-.contact .hand{text-align:center;color:var(--amber);font-size:clamp(26px,3.4vw,38px);margin:20px 0 0;transform:rotate(-1.5deg)}
-.mail-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:42px 0 76px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:14px 28px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15.5px;transition:.25s;border:1px solid transparent;cursor:pointer;font-family:inherit}
-.btn-solid{background:var(--paper);color:var(--ink)}
-.btn-solid:hover{background:var(--magenta);color:#fff}
-.btn-ghost{border-color:rgba(243,239,228,.35);color:var(--paper);background:transparent}
-.btn-ghost:hover{border-color:var(--paper)}
-.socials{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
-.socials a{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:20px 18px 20px 0;border-bottom:1px solid rgba(243,239,228,.09);border-right:1px solid rgba(243,239,228,.09);text-decoration:none;min-height:58px;transition:.25s}
-.socials a:nth-child(3n){border-right:0}
-.socials a:hover{background:rgba(243,239,228,.05)}
-.socials .s-name{font-weight:700}
-.socials .s-handle{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--faint)}
-.socials .arr{color:var(--magenta)}
-footer{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:26px 0 calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
-@media(max-width:860px){.socials{grid-template-columns:1fr 1fr}.socials a:nth-child(3n){border-right:1px solid rgba(243,239,228,.09)}.socials a:nth-child(2n){border-right:0}}
-@media(max-width:520px){.socials{grid-template-columns:1fr}.socials a{border-right:0!important}}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  /* animation:none, not a near-zero duration — a .001s infinite pulse strobes */
-  *,*::before,*::after{animation:none!important;transition:none!important}
-}
-</style>
 
 
-<style>
-/* ===== archive teaser : the shelf now lives on archive.html ===== */
-.arch-teaser{padding:clamp(80px,11vw,140px) var(--pad);background:radial-gradient(52% 30% at 88% 0%,rgba(224,68,216,.14),transparent 70%),var(--ink)}
-.teaser-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
-.teaser-note{color:var(--dim);max-width:44ch;margin:0;font-size:16.5px}
-.teaser-note strong{color:var(--paper)}
-.teaser-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:clamp(36px,5vw,54px)}
-/* same card system as the archive shelves: border, radius, mount, caption */
-figure.creative{margin:0;border:1px solid rgba(243,239,228,.14);border-radius:14px;overflow:hidden;background:var(--ink2);transition:border-color .25s ease}
-figure.creative:hover{border-color:rgba(243,239,228,.34)}
-figure.creative figcaption{display:flex;flex-direction:column;gap:2px;padding:13px 16px 15px}
-figure.creative figcaption b{font-size:15px;line-height:1.3}
-figure.creative figcaption span{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);line-height:1.5}
-.teaser-link{display:block;aspect-ratio:4/3;overflow:hidden;background:#0b0914;text-decoration:none}
-.teaser-link img{width:100%;height:100%;object-fit:cover;opacity:1;filter:none;transition:transform .65s cubic-bezier(.2,.8,.2,1)}
-.teaser-link.plate-paper{background:#f6f1e3}
-.teaser-link.plate-white{background:#ffffff}
-.teaser-link.plate-paper img,.teaser-link.plate-white img{object-fit:contain;padding:14px}
-figure.creative:hover .teaser-link img{transform:scale(1.035)}
-.teaser-link:focus-visible{outline:2px solid var(--amber);outline-offset:-2px}
-.teaser-cta{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:clamp(32px,4.5vw,46px)}
-.teaser-cta .hand{color:var(--amber);font-size:26px;transform:rotate(-1.5deg)}
-.teaser-counts{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
-@media(max-width:980px){.teaser-strip{grid-template-columns:1fr 1fr}}
-@media(max-width:680px){.teaser-strip{gap:12px}.teaser-counts{margin-left:0}}
-</style>
 
-<style>
-/* ===== motion layer : transform/opacity only, compositor-friendly.
-   Nothing here repaints per frame: no background-position animation
-   (the photo-filled words stay static), no backdrop blur, no layout
-   properties in transitions. prefers-reduced-motion kills it all via
-   the global rule above; JS effects also check it. ===== */
-.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:80;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--violet),var(--magenta),var(--amber));pointer-events:none}
-.cursor-glow{position:fixed;top:0;left:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;z-index:2;pointer-events:none;opacity:.5;background:radial-gradient(circle,rgba(124,92,255,.20),rgba(224,68,216,.08) 42%,transparent 68%);will-change:transform}
-.ticker{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:13px 0;margin-top:10px}
-.ticker-track{display:flex;width:max-content;animation:tick 26s linear infinite;font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
-.ticker:hover .ticker-track{animation-play-state:paused}
-@keyframes tick{to{transform:translateX(-50%)}}
-
-/* hero life */
-.bridge{animation:bridgeFloat 5s ease-in-out infinite alternate}
-@keyframes bridgeFloat{from{transform:translate(-50%,-50%)}to{transform:translate(-50%,calc(-50% - 9px))}}
-.portrait{animation:portraitFloat 6s ease-in-out infinite alternate}
-@keyframes portraitFloat{from{transform:rotate(4deg) translateY(0)}to{transform:rotate(2.4deg) translateY(-8px)}}
-.lens img.bg{transform:scale(1.07);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
-.lens-ctl input{-webkit-appearance:none;appearance:none;background:transparent}
-.lens-ctl input::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--violet-soft),var(--magenta));border-radius:2px}
-.lens-ctl input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-12px;border-radius:50%;background:var(--magenta);border:3px solid var(--paper);cursor:grab;transition:transform .2s}
-.lens-ctl input::-webkit-slider-thumb:hover{transform:scale(1.18)}
-.lens-ctl input::-webkit-slider-thumb:active{cursor:grabbing;transform:scale(1.05)}
-.lens-ctl input::-moz-range-track{height:2px;background:linear-gradient(90deg,var(--violet-soft),var(--magenta))}
-.lens-ctl input::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--magenta);border:3px solid var(--paper);cursor:grab}
-
-/* rail active dot */
-.rail nav a{position:relative}
-.rail nav a::after{content:"";position:absolute;right:0;top:50%;width:6px;height:6px;border-radius:50%;background:var(--accent);transform:translateY(-50%) scale(0);transition:transform .35s cubic-bezier(.2,1.6,.3,1)}
-.rail nav a.on::after{transform:translateY(-50%) scale(1)}
-
-/* cards: lift, tilt (JS) and a shine sweep */
-figure.creative,figure.hoard,figure.pack,.logo-tile{position:relative;transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .25s ease}
-figure.creative.tilting,figure.hoard.tilting,figure.pack.tilting,.logo-tile.tilting{transition:border-color .25s ease;will-change:transform}
-figure.creative::after,figure.hoard::after,figure.pack::after,.logo-tile::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.13) 50%,transparent 58%);transform:translateX(-140%) skewX(-14deg);transition:transform .85s cubic-bezier(.2,.8,.2,1)}
-figure.creative:hover::after,figure.hoard:hover::after,figure.pack:hover::after,.logo-tile:hover::after{transform:translateX(140%) skewX(-14deg)}
-figure.creative .zoom img,figure.hoard .zoom img,figure.pack .zoom img{transition:transform .65s cubic-bezier(.2,.8,.2,1)}
-figure.creative:hover .zoom img,figure.hoard:hover .zoom img,figure.pack:hover .zoom img{transform:scale(1.035)}
-figure.creative figcaption b,figure.hoard figcaption b,figure.pack figcaption b,.logo-tile figcaption b{transition:color .25s}
-figure.creative:hover figcaption b,figure.hoard:hover figcaption b,figure.pack:hover figcaption b,.logo-tile:hover figcaption b{color:var(--amber)}
-
-/* case-study collage + palette + tags micro-motion */
-.collage .over{transition:transform .55s cubic-bezier(.2,.8,.2,1)}
-.collage:hover .over{transform:translateY(-7px) rotate(-1.2deg)}
-.collage .stamp{transition:transform .55s cubic-bezier(.2,.8,.2,1)}
-.collage:hover .stamp{transform:rotate(11deg) scale(1.06)}
-.sw i{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.sw:hover i{transform:translateY(-4px)}
-.f-tags span{display:inline-block;transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s,color .3s}
-.f-tags span:hover{transform:translateY(-2px);border-color:var(--accent);color:var(--paper)}
-.f-link{transition:transform .3s cubic-bezier(.2,.8,.2,1)}
-.f-link:hover{transform:translateX(5px)}
-.spec-row{transition:background .3s}
-.spec-row h3{transition:transform .4s cubic-bezier(.2,.8,.2,1)}
-.spec-row:hover{background:rgba(243,239,228,.035)}
-.spec-row:hover h3{transform:translateX(9px)}
-
-/* buttons + socials */
-.btn{position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.2,1.4,.3,1),background .25s,color .25s,border-color .25s}
-.btn:active{transform:scale(.96)}
-.socials .arr{display:inline-block;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
-.socials a:hover .arr{transform:translate(4px,-4px)}
-.socials .s-name{display:inline-block;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
-.socials a:hover .s-name{transform:translateX(7px)}
-
-/* lightbox entrance */
-dialog.lightbox[open]{animation:lbIn .38s cubic-bezier(.2,.9,.25,1.15)}
-dialog.lightbox::backdrop{animation:lbFade .3s ease}
-@keyframes lbIn{from{opacity:0;transform:translateY(20px) scale(.955)}to{opacity:1;transform:none}}
-@keyframes lbFade{from{opacity:0}to{opacity:1}}
-dialog.lightbox .lb-close{transition:transform .35s cubic-bezier(.2,.8,.2,1),background .25s}
-dialog.lightbox .lb-close:hover{transform:rotate(90deg);background:var(--magenta)}
-</style>
 
 <!-- ================= ARCHIVE TEASER ================= -->
 <section class="arch-teaser" id="archive" aria-labelledby="archive-title">
@@ -981,7 +1518,7 @@ dialog.lightbox .lb-close:hover{transform:rotate(90deg);background:var(--magenta
   <div class="teaser-cta reveal">
     <a class="btn btn-solid" data-archive-link href="archive.html">Open the archive ↗</a>
     <span class="hand">picked, not dumped — tap any frame full-size</span>
-    <span class="teaser-counts">33 pieces · 4 shelves</span>
+    <span class="teaser-counts"><span data-count="33">33</span> pieces · <span data-count="4">4</span> shelves</span>
   </div>
 </section>
 
@@ -990,7 +1527,7 @@ dialog.lightbox .lb-close:hover{transform:rotate(90deg);background:var(--magenta
   <p class="kicker reveal">Spec sheet · Services</p>
   <h2 class="big-title reveal" id="services-title">What I build<br><span class="serif">before dark</span></h2>
 
-  <div class="spec reveal">
+  <div class="spec">
     <div class="spec-row">
       <span class="no">/ A</span>
       <div><h3>Brand identity <span class="serif">&amp; systems</span></h3><span class="hand">a mood first, then rules</span></div>
@@ -1020,7 +1557,7 @@ dialog.lightbox .lb-close:hover{transform:rotate(90deg);background:var(--magenta
     </div>
   </div>
 
-  <div class="tools reveal" aria-label="Tools">
+  <div class="tools" role="group" aria-label="Tools">
     <span class="tlabel">Tools of the day →</span>
     <span>Figma</span><span>Illustrator</span><span>Photoshop</span><span>Canva</span>
     <span>Shopify</span><span>HTML / CSS</span><span>AI-assisted dev</span><span>DaVinci Resolve · basic</span>
@@ -1035,7 +1572,7 @@ dialog.lightbox .lb-close:hover{transform:rotate(90deg);background:var(--magenta
     <p class="lead">By day I arrange pixels. By night I arrange <span class="serif">myself</span> — under darker skies, somewhere the ridgeline cuts the last light, usually with Seven parked nearby.</p>
   </div>
 
-  <div class="sheet reveal">
+  <div class="sheet">
     <div class="sheet-grid">
       <figure class="shot">
         <img src="__ASSET_25__" width="1080" height="1702" alt="Mountains with snow and a frozen foreground — photograph by Pritam Kumar" loading="lazy" decoding="async">
@@ -1066,7 +1603,7 @@ dialog.lightbox .lb-close:hover{transform:rotate(90deg);background:var(--magenta
     </div>
     <div class="sheet-foot">
       <p>Every frame on this sheet — and the night lens up top — is mine: mountains, dusk and night, shot on the road and published on Unsplash.</p>
-      <a class="textlink" href="https://unsplash.com/@pritamxd" target="_blank" rel="me noopener">All 21 frames on Unsplash — @pritamxd ↗</a>
+      <a class="textlink" href="https://unsplash.com/@pritamxd" target="_blank" rel="me noopener">All&nbsp;<span data-count="21">21</span>&nbsp;frames on Unsplash — @pritamxd ↗</a>
     </div>
   </div>
 </section>
@@ -1107,26 +1644,12 @@ dialog.lightbox .lb-close:hover{transform:rotate(90deg);background:var(--magenta
 </section>
 
 
-<style>
-/* ===== FAQ : plain answers, same ink world (AEO/AIO visible source) ===== */
-.faq{padding:clamp(80px,11vw,140px) var(--pad);background:radial-gradient(52% 30% at 12% 0%,rgba(124,92,255,.16),transparent 70%),var(--ink)}
-.faq-list{margin-top:clamp(36px,5vw,56px);border-top:1px solid var(--line);max-width:920px}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;padding:20px 4px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary h3{margin:0;font-size:clamp(19px,2.4vw,26px);font-weight:780;font-stretch:106%;line-height:1.2}
-.faq summary .plus{font-family:"IBM Plex Mono",monospace;color:var(--magenta);font-size:22px;flex:none;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
-.faq details[open] summary .plus{transform:rotate(45deg)}
-.faq summary:hover h3{color:var(--amber)}
-.faq .a{color:var(--dim);font-size:16px;line-height:1.7;max-width:68ch;margin:0;padding:0 4px 26px}
-.faq .a a{color:var(--amber);font-weight:650}
-</style>
 
 <!-- ================= FAQ ================= -->
 <section class="faq" id="faq" aria-labelledby="faq-title">
   <p class="kicker reveal">Straight answers · FAQ</p>
   <h2 class="big-title reveal" id="faq-title">Asked, <span class="serif">answered plainly</span></h2>
-  <div class="faq-list reveal">
+  <div class="faq-list">
     <details open>
       <summary><h3>Who is Pritam Kumar?</h3><span class="plus" aria-hidden="true">+</span></summary>
       <p class="a">Pritam Kumar is a brand and web designer in India with about two years of hands-on experience. His work includes the brand identity and website for Dantveda Clinic in Ballia, the logo, identity and admissions website for SSNMR in Dumka while at Sanmat, graphic design for multiple clients at Cinematickers in Ranchi, the Seven: The Café concept, and a homepage redesign for KimAI. Outside work he photographs mountains, dusk and night scenes, published on Unsplash as @pritamxd.</p>
@@ -1164,7 +1687,7 @@ dialog.lightbox .lb-close:hover{transform:rotate(90deg);background:var(--magenta
     <button type="button" class="btn btn-ghost" id="copyEmail" aria-live="polite">Copy email</button>
   </div>
 
-  <div class="socials reveal">
+  <div class="socials">
     <a href="https://www.linkedin.com/in/pritamxdesign" target="_blank" rel="me noopener"><span><span class="s-name">LinkedIn</span><br><span class="s-handle">in/pritamxdesign</span></span><span class="arr">↗</span></a>
     <a href="https://github.com/PritamXDesign" target="_blank" rel="me noopener"><span><span class="s-name">GitHub</span><br><span class="s-handle">PritamXDesign</span></span><span class="arr">↗</span></a>
     <a href="https://www.instagram.com/pritamxdesign" target="_blank" rel="me noopener"><span><span class="s-name">Instagram — work</span><br><span class="s-handle">@pritamxdesign</span></span><span class="arr">↗</span></a>
@@ -1181,265 +1704,5 @@ dialog.lightbox .lb-close:hover{transform:rotate(90deg);background:var(--magenta
 </section>
 </main>
 
-<script>
-(function(){
-  "use strict";
-  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  /* archive links: archive.html sits beside index.html as static files;
-     the hosted artifact only serves index.html + assets/, so there the
-     same page is reached at assets/archive.html */
-  if(/\/spaces\//.test(location.pathname)){
-    document.querySelectorAll("[data-archive-link]").forEach(function(a){
-      a.setAttribute("href", a.getAttribute("href").replace(/^archive\.html/, "assets/archive.html"));
-    });
-  }
-
-  /* lens balance — coalesced to one style write per frame */
-  var lenses = document.getElementById("lenses");
-  var slider = document.getElementById("lensSlider");
-  var splitQueued = false;
-  function setSplit(v){ lenses.style.setProperty("--split", v); }
-  slider.addEventListener("input", function(){
-    if(splitQueued) return;
-    splitQueued = true;
-    requestAnimationFrame(function(){ splitQueued = false; setSplit(slider.value); });
-  });
-  setSplit(slider.value);
-
-  /* India clock + phase */
-  var clock = document.getElementById("clock");
-  function tick(){
-    try{
-      var now = new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Kolkata"}));
-      var h = now.getHours(), m = now.getMinutes();
-      var phase = h<6 ? "deep night" : h<9 ? "first light" : h<17 ? "pixel hours" : h<19 ? "last light" : h<22 ? "darker skies" : "deep night";
-      clock.textContent = (h<10?"0":"")+h+":"+(m<10?"0":"")+m+" IST · "+phase;
-    }catch(e){ clock.textContent = "IST"; }
-  }
-  tick(); setInterval(tick, 30000);
-
-  /* artboard coordinates — rAF-throttled, and only written when the text
-     actually changes, so pointermove never forces extra paints */
-  var coords = document.getElementById("coords");
-  if(window.matchMedia("(pointer:fine)").matches){
-    var lastX = 0, lastY = 0, coordsQueued = false, lastCoords = "";
-    document.addEventListener("pointermove", function(e){
-      lastX = e.clientX; lastY = e.clientY;
-      if(coordsQueued) return;
-      coordsQueued = true;
-      requestAnimationFrame(function(){
-        coordsQueued = false;
-        var text = "x "+String(Math.round(lastX)).padStart(4,"0")+" · y "+String(Math.round(lastY + window.scrollY)).padStart(4,"0");
-        if(text !== lastCoords){ lastCoords = text; coords.textContent = text; }
-      });
-    }, {passive:true});
-  }
-
-  /* stagger: teaser cards, socials and spec rows reveal one by one
-     instead of as one block */
-  [".teaser-strip figure", ".socials a", ".spec-row",
-   ".hero-foot > div", ".shot"].forEach(function(sel){
-    document.querySelectorAll(sel).forEach(function(el, i){
-      el.classList.add("reveal");
-      el.style.setProperty("--d", ((i % 4) * 70) + "ms");
-    });
-  });
-
-  /* reveal + accent worlds + rail state */
-  var revealEls = document.querySelectorAll(".reveal");
-  var frames = document.querySelectorAll(".frame[data-accent]");
-  var railLinks = document.querySelectorAll(".rail nav a[data-sec]");
-  if("IntersectionObserver" in window){
-    /* rootMargin reaches 18% of the viewport height below the fold, so the
-       rise starts off-screen instead of flashing a visible element out */
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
-      });
-    }, {rootMargin:"0px 0px 18% 0px", threshold:0});
-    if(!reduced){
-      revealEls.forEach(function(el){
-        if(el.getBoundingClientRect().top > window.innerHeight) io.observe(el);
-      });
-    }
-
-    /* centre-band rootMargin: exactly one frame/section owns the accent and
-       the rail state at a time, so colours can't flip-flop between two
-       intersecting sections while scrolling */
-    var ioFrame = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if(en.isIntersecting){
-          document.documentElement.style.setProperty("--accent", en.target.getAttribute("data-accent"));
-        }
-      });
-    }, {rootMargin:"-45% 0px -45% 0px", threshold:0});
-    frames.forEach(function(f){ ioFrame.observe(f); });
-
-    var ioSec = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if(en.isIntersecting){
-          railLinks.forEach(function(a){ a.classList.toggle("on", a.getAttribute("data-sec")===en.target.id); });
-        }
-      });
-    }, {rootMargin:"-45% 0px -45% 0px", threshold:0});
-    ["work","archive","services","night","path","contact"].forEach(function(id){
-      var el = document.getElementById(id); if(el) ioSec.observe(el);
-    });
-  } else {
-    revealEls.forEach(function(el){ el.classList.add("in"); });
-  }
-
-  /* route fill + lit stops — rAF-throttled, transform-only, and only
-     measured while the route is actually near the viewport */
-  var track = document.getElementById("routeTrack");
-  var fill = document.getElementById("routeFill");
-  var stops = Array.prototype.slice.call(track.querySelectorAll(".stop"));
-  var trackNear = true, routeQueued = false, lastP = -1;
-  function routeProgress(){
-    var r = track.getBoundingClientRect();
-    var vh = window.innerHeight;
-    var p = Math.min(1, Math.max(0, (vh*0.72 - r.top) / r.height));
-    if(Math.abs(p - lastP) > 0.001){
-      lastP = p;
-      fill.style.transform = "scaleY(" + p + ")";
-    }
-    stops.forEach(function(s){
-      var lit = s.getBoundingClientRect().top < vh*0.72;
-      if(s.classList.contains("lit") !== lit) s.classList.toggle("lit", lit);
-    });
-  }
-  function queueRoute(){
-    if(!trackNear || routeQueued) return;
-    routeQueued = true;
-    requestAnimationFrame(function(){ routeQueued = false; routeProgress(); });
-  }
-  if("IntersectionObserver" in window){
-    new IntersectionObserver(function(entries){
-      trackNear = entries[0].isIntersecting;
-      if(trackNear) queueRoute();
-    }, {rootMargin:"25% 0px 25% 0px"}).observe(track);
-  }
-  routeProgress();
-  window.addEventListener("scroll", queueRoute, {passive:true});
-  window.addEventListener("resize", queueRoute);
-
-
-  /* ===== motion layer: every handler is rAF-coalesced and writes only
-     transform/opacity, so exploring the page never triggers repaint
-     storms or the flicker the photo-filled words once had ===== */
-  var finePointer = window.matchMedia("(pointer:fine)").matches;
-
-  /* scroll progress */
-  var progress = document.createElement("div");
-  progress.className = "progress";
-  progress.setAttribute("aria-hidden", "true");
-  document.body.appendChild(progress);
-  var progQueued = false;
-  function paintProgress(){
-    var max = document.documentElement.scrollHeight - window.innerHeight;
-    var p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
-    progress.style.transform = "scaleX(" + p + ")";
-  }
-  window.addEventListener("scroll", function(){
-    if(progQueued) return;
-    progQueued = true;
-    requestAnimationFrame(function(){ progQueued = false; paintProgress(); });
-  }, {passive:true});
-  paintProgress();
-
-  if(finePointer && !reduced){
-    /* cursor glow that trails the pointer with a soft lag */
-    var glow = document.createElement("div");
-    glow.className = "cursor-glow";
-    glow.setAttribute("aria-hidden", "true");
-    document.body.appendChild(glow);
-    var gx = -600, gy = -600, tx = -600, ty = -600, glowRaf = null;
-    function glowStep(){
-      gx += (tx - gx) * 0.085;
-      gy += (ty - gy) * 0.085;
-      glow.style.transform = "translate3d(" + gx + "px," + gy + "px,0)";
-      if(Math.abs(tx - gx) > 0.4 || Math.abs(ty - gy) > 0.4){
-        glowRaf = requestAnimationFrame(glowStep);
-      } else { glowRaf = null; }
-    }
-    document.addEventListener("pointermove", function(e){
-      tx = e.clientX; ty = e.clientY;
-      if(!glowRaf) glowRaf = requestAnimationFrame(glowStep);
-    }, {passive:true});
-
-    /* tilt + lift on archive cards and logo tiles */
-    document.querySelectorAll("figure.creative, figure.hoard, figure.pack, .logo-tile").forEach(function(card){
-      var rect = null, raf = null, px = 0, py = 0;
-      card.addEventListener("pointerenter", function(){
-        rect = card.getBoundingClientRect();
-        card.classList.add("tilting");
-      });
-      card.addEventListener("pointermove", function(e){
-        if(!rect) rect = card.getBoundingClientRect();
-        px = (e.clientX - rect.left) / rect.width - 0.5;
-        py = (e.clientY - rect.top) / rect.height - 0.5;
-        if(raf) return;
-        raf = requestAnimationFrame(function(){
-          raf = null;
-          card.style.transform = "perspective(900px) rotateX(" + (-py * 5).toFixed(2) +
-            "deg) rotateY(" + (px * 6).toFixed(2) + "deg) translateY(-4px)";
-        });
-      }, {passive:true});
-      card.addEventListener("pointerleave", function(){
-        rect = null;
-        card.classList.remove("tilting");
-        card.style.transform = "";
-      });
-    });
-
-    /* magnetic buttons */
-    document.querySelectorAll(".btn").forEach(function(btn){
-      var raf = null, mx = 0, my = 0;
-      btn.addEventListener("pointermove", function(e){
-        var r = btn.getBoundingClientRect();
-        mx = (e.clientX - r.left - r.width / 2) * 0.22;
-        my = (e.clientY - r.top - r.height / 2) * 0.32;
-        if(raf) return;
-        raf = requestAnimationFrame(function(){
-          raf = null;
-          btn.style.transform = "translate(" + mx.toFixed(1) + "px," + my.toFixed(1) + "px)";
-        });
-      }, {passive:true});
-      btn.addEventListener("pointerleave", function(){ btn.style.transform = ""; });
-    });
-
-    /* hero lenses drift against the pointer, day and night in opposition */
-    var lensImgs = lenses.querySelectorAll("img.bg");
-    var lensRaf = null, lx = 0, ly = 0;
-    lenses.addEventListener("pointermove", function(e){
-      var r = lenses.getBoundingClientRect();
-      lx = (e.clientX - r.left) / r.width - 0.5;
-      ly = (e.clientY - r.top) / r.height - 0.5;
-      if(lensRaf) return;
-      lensRaf = requestAnimationFrame(function(){
-        lensRaf = null;
-        lensImgs[0].style.transform = "scale(1.07) translate(" + (lx * -14).toFixed(1) + "px," + (ly * -8).toFixed(1) + "px)";
-        lensImgs[1].style.transform = "scale(1.07) translate(" + (lx * 14).toFixed(1) + "px," + (ly * 8).toFixed(1) + "px)";
-      });
-    }, {passive:true});
-    lenses.addEventListener("pointerleave", function(){
-      lensImgs[0].style.transform = "";
-      lensImgs[1].style.transform = "";
-    });
-  }
-
-  /* copy email */
-  var copyBtn = document.getElementById("copyEmail");
-  copyBtn.addEventListener("click", function(){
-    var done = function(){ copyBtn.textContent = "Copied ✓"; setTimeout(function(){ copyBtn.textContent = "Copy email"; }, 2200); };
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText("impr3tam@gmail.com").then(done).catch(function(){ copyBtn.textContent = "impr3tam@gmail.com"; });
-    } else { copyBtn.textContent = "impr3tam@gmail.com"; }
-  });
-
-  document.getElementById("year").textContent = new Date().getFullYear();
-})();
-</script>
 <script src="assets/assets-0.js"></script><script src="assets/assets-1.js"></script><script>(function(){function rep(s){return s.replace(/__ASSET_(\d+)__/g,function(m,k){return window.__A[k]||m;});}document.querySelectorAll("*").forEach(function(el){for(var i=0;i<el.attributes.length;i++){var a=el.attributes[i];if(a.value.indexOf("__ASSET_")>-1)a.value=rep(a.value);}if(el.tagName==="STYLE"&&el.textContent.indexOf("__ASSET_")>-1)el.textContent=rep(el.textContent);});})();</script></body>
 </html>
