@@ -21,7 +21,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--ink);color:var(--paper);font-family:"Archivo",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 ::selection{background:var(--magenta);color:#fff}
-a{color:inherit} img{display:block;max-width:100%}
+a{color:inherit} img{display:block;max-width:100%;height:auto}
 .mono{font-family:"IBM Plex Mono",monospace}
 .serif{font-family:"Newsreader",Georgia,serif;font-style:italic;font-weight:400}
 .hand{font-family:"Caveat",cursive}
@@ -87,8 +87,8 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
 .lens.night .lens-t{font-family:"Newsreader",serif;font-style:italic;text-transform:none;font-weight:420;font-size:clamp(26px,3.6vw,46px)}
 .lens .lens-s{color:rgba(255,255,255,.88);font-size:14.5px;max-width:34ch;margin-top:8px}
 .lens.night .lens-s{margin-left:auto}
-.bridge{position:absolute;left:calc(var(--split,52)*1%);top:50%;transform:translate(-50%,-50%);z-index:5;width:clamp(96px,13vw,168px);pointer-events:none;filter:drop-shadow(0 14px 34px rgba(0,0,0,.6))}
-.portrait{position:absolute;right:clamp(8px,3vw,44px);top:-58px;width:clamp(104px,14vw,172px);z-index:6;transform:rotate(4deg);filter:drop-shadow(0 16px 30px rgba(0,0,0,.55))}
+.bridge{height:auto;position:absolute;left:calc(var(--split,52)*1%);top:50%;transform:translate(-50%,-50%);z-index:5;width:clamp(96px,13vw,168px);pointer-events:none;filter:drop-shadow(0 14px 34px rgba(0,0,0,.6))}
+.portrait{height:auto;position:absolute;right:clamp(8px,3vw,44px);top:-58px;width:clamp(104px,14vw,172px);z-index:6;transform:rotate(4deg);filter:drop-shadow(0 16px 30px rgba(0,0,0,.55))}
 .lens-ctl{position:relative;display:flex;align-items:center;gap:18px;margin-top:22px;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
 .lens-ctl input{flex:1;accent-color:var(--magenta);height:36px;cursor:ew-resize}
 .hero-foot{position:relative;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:34px}
@@ -139,7 +139,7 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
 <body>
 
 <aside class="rail" aria-label="Site rail">
-  <a href="#top" aria-label="Pritam Kumar — home"><img class="mark" src="__ASSET_6__" alt="Pritam's two-lens logo"></a>
+  <a href="#top" aria-label="Pritam Kumar — home"><img class="mark" src="__ASSET_6__" width="805" height="620" alt="Pritam's two-lens logo"></a>
   <nav>
     <a href="#work" data-sec="work">Work</a>
     <a href="#archive" data-sec="archive">Archive</a>
@@ -173,7 +173,7 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
   <div class="lenses" id="lenses">
     <img class="portrait" src="__ASSET_7__" alt="Portrait of Pritam Kumar">
     <figure class="lens day" style="margin:0">
-      <img class="bg" src="__ASSET_8__" alt="Seven: The Café interior — forest-green walls, brass and ivory, latte in the foreground" fetchpriority="high">
+      <img class="bg" src="__ASSET_8__" width="1344" height="756" alt="Seven: The Café interior — forest-green walls, brass and ivory, latte in the foreground" fetchpriority="high">
       <div class="tint"></div>
       <figcaption>
         <span class="lens-k">Left lens · the work</span>
@@ -183,7 +183,7 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
     </figure>
     <img class="bridge" src="__ASSET_9__" alt="" aria-hidden="true">
     <figure class="lens night" style="margin:0">
-      <img class="bg" src="__ASSET_10__" alt="A crowd in silhouette watching first light catch a snow-covered mountain range — photograph by Pritam Kumar">
+      <img class="bg" src="__ASSET_10__" width="1080" height="736" alt="A crowd in silhouette watching first light catch a snow-covered mountain range — photograph by Pritam Kumar">
       <div class="tint"></div>
       <figcaption>
         <span class="lens-k">Right lens · after hours</span>
@@ -209,6 +209,8 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
 </header>
 
 <!-- ================= MANIFESTO ================= -->
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Brand identity ✦ Web design ✦ Print ✦ Signage ✦ Packaging ✦ Logo systems ✦ Photography ✦&nbsp;</span><span>Brand identity ✦ Web design ✦ Print ✦ Signage ✦ Packaging ✦ Logo systems ✦ Photography ✦&nbsp;</span></div></div>
+
 <section class="manifesto">
   <p>I build brands for a <a class="vio photo-fill fill-clinic" href="#work" aria-label="clinic — Dantveda Clinic, see the work">clinic</a>, a <a class="vio photo-fill fill-cafe" href="#work" aria-label="café — Seven: The Café, see the work">café</a> and a <a class="vio photo-fill fill-classroom" href="#work" aria-label="classroom — SSNMR, see the work">classroom</a> — then chase <a class="serif photo-fill fill-skies" href="https://unsplash.com/photos/17KEQVsa-aQ?utm_source=pritamxdesign&amp;utm_medium=referral" target="_blank" rel="noopener" aria-label="darker skies — Pritam's dusk photograph on Unsplash">darker skies</a> on <a class="serif photo-fill fill-seven" href="#night" aria-label="Seven — Pritam's white Triumph Speed 400, see the night section">Seven</a>.</p>
   <p class="fill-note">the words are the photographs — tap one ↑</p>
@@ -249,7 +251,7 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
 .collage .main{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
 .collage .over{position:absolute;width:52%;aspect-ratio:16/10;object-fit:cover;border-radius:14px;bottom:-9%;left:-4%;border:6px solid var(--frame-bg,#0d0a1f);box-shadow:0 24px 50px rgba(0,0,0,.45)}
 .frame.flip .collage .over{left:auto;right:-4%}
-.collage .stamp{position:absolute;top:-26px;right:14px;width:clamp(96px,13vw,150px);transform:rotate(6deg);filter:drop-shadow(0 12px 24px rgba(0,0,0,.4))}
+.collage .stamp{height:auto;position:absolute;top:-26px;right:14px;width:clamp(96px,13vw,150px);transform:rotate(6deg);filter:drop-shadow(0 12px 24px rgba(0,0,0,.4))}
 .collage .plate{position:absolute;left:14px;top:14px;background:rgba(7,5,18,.86);color:var(--paper);font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:8px}
 .crop::before,.crop::after{content:"";position:absolute;width:26px;height:26px;border:2px solid var(--accent);z-index:3}
 .crop::before{top:-12px;left:-12px;border-right:0;border-bottom:0}
@@ -328,7 +330,7 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
    the fold and starts the rise while they are still off-screen, so nothing
    already visible ever flashes to opacity:0 and back */
 .reveal{opacity:1}
-.reveal.in{animation:rise .85s cubic-bezier(.2,.7,.2,1) both}
+.reveal.in{animation:rise .85s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:var(--d,0s)}
 @keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
 </style>
 
@@ -347,9 +349,9 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
     <span class="ghost" aria-hidden="true">01</span>
     <div class="frame-grid">
       <div class="collage crop reveal">
-        <img class="main" src="__ASSET_11__" alt="Dantveda Clinic storefront in Hanumanganj, Ballia, dressed with marigold garlands">
+        <img class="main" src="__ASSET_11__" width="1024" height="768" alt="Dantveda Clinic storefront in Hanumanganj, Ballia, dressed with marigold garlands">
         <span class="plate">The real storefront · Ballia</span>
-        <img class="over" src="__ASSET_12__" alt="Dantveda Clinic website homepage">
+        <img class="over" src="__ASSET_12__" width="1200" height="750" alt="Dantveda Clinic website homepage">
       </div>
       <div class="reveal">
         <p class="f-meta"><span>01 · 2024–2026 · Ballia</span><span class="swatches" aria-hidden="true"><i style="background:#F4D07D"></i><i style="background:#3A4C55"></i><i style="background:#2C3E50"></i><i style="background:#FFF8E7"></i><i style="background:#FFFFFF"></i></span><span>Warm yellow, slate &amp; cream</span></p>
@@ -374,16 +376,16 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
     <span class="ghost" aria-hidden="true">7</span>
     <div class="frame-grid">
       <div class="collage crop reveal">
-        <img class="main" src="__ASSET_13__" alt="Seven: The Café — forest-green interior with terracotta counter">
+        <img class="main" src="__ASSET_13__" width="1344" height="756" alt="Seven: The Café — forest-green interior with terracotta counter">
         <span class="plate">Forest #183C32 · signal yellow #FFE100</span>
-        <img class="over" src="__ASSET_14__" alt="Seven café table spread — burger, club sandwiches, fries and coffee">
+        <img class="over" src="__ASSET_14__" width="1200" height="800" alt="Seven café table spread — burger, club sandwiches, fries and coffee">
       </div>
       <div class="reveal">
         <p class="f-meta"><span>02 · 2026 · Ranchi concept</span><span class="swatches" aria-hidden="true"><i style="background:#183C32"></i><i style="background:#FFE100"></i><i style="background:#B49A70"></i></span><span>Emotion first</span></p>
         <h3 class="f-name">Seven: <span class="serif">The Café</span></h3>
         <span class="f-mood">named after the bike, obviously</span>
         <p class="f-copy">A café designed the way I'd want to walk into it — <strong>warm, unhurried, a little nocturnal</strong>. The 7 hides inside the wordmark in signal yellow; everything else slows down. A place that exists first as a mood, then as a menu.</p>
-        <div class="logo-plate" style="margin-top:24px"><img src="__ASSET_15__" alt="Seven The Cafe wordmark, with a yellow 7 inside the word"></div>
+        <div class="logo-plate" style="margin-top:24px"><img src="__ASSET_15__" width="795" height="260" alt="Seven The Cafe wordmark, with a yellow 7 inside the word"></div>
         <div class="f-facts">
           <div><span class="k">Role</span><span class="v">Designer</span></div>
           <div><span class="k">Year</span><span class="v">2026</span></div>
@@ -402,10 +404,10 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
     <span class="ghost" aria-hidden="true">03</span>
     <div class="frame-grid">
       <div class="collage crop reveal">
-        <img class="main" src="__ASSET_16__" alt="Sanmat School of Nursing and Medical Research building, Dumka">
+        <img class="main" src="__ASSET_16__" width="1200" height="758" alt="Sanmat School of Nursing and Medical Research building, Dumka">
         <span class="plate">SSNMR · Dumka</span>
-        <img class="stamp" src="__ASSET_17__" alt="SSNMR crest — open book, flame and caduceus in navy, maroon and gold">
-        <img class="over" src="__ASSET_18__" alt="Sanmat SBIF Maatrichhaya awareness session poster, 2025" style="aspect-ratio:4/5;width:38%">
+        <img class="stamp" src="__ASSET_17__" width="700" height="698" alt="SSNMR crest — open book, flame and caduceus in navy, maroon and gold">
+        <img class="over" src="__ASSET_18__" width="800" height="1000" alt="Sanmat SBIF Maatrichhaya awareness session poster, 2025" style="aspect-ratio:4/5;width:38%">
       </div>
       <div class="reveal">
         <p class="f-meta"><span>03 · Sanmat · Dumka</span><span class="swatches" aria-hidden="true"><i style="background:#1B2A4A"></i><i style="background:#9D193D"></i><i style="background:#F2B705"></i></span><span>Navy, maroon &amp; gold</span></p>
@@ -461,7 +463,7 @@ h1 .x{color:var(--magenta);-webkit-text-stroke:0}
     <span class="ghost" aria-hidden="true">05</span>
     <div class="frame-grid">
       <div class="collage crop reveal">
-        <img class="main" src="__ASSET_19__" alt="KimAI homepage hero — a customer smiling at her phone on a sofa">
+        <img class="main" src="__ASSET_19__" width="1600" height="900" alt="KimAI homepage hero — a customer smiling at her phone on a sofa">
         <span class="plate">Homepage redesign · 1440px</span>
       </div>
       <div class="reveal">
@@ -563,7 +565,7 @@ section.night{padding:clamp(80px,11vw,140px) var(--pad);background:linear-gradie
 .socials{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
 .socials a{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:20px 18px 20px 0;border-bottom:1px solid rgba(243,239,228,.09);border-right:1px solid rgba(243,239,228,.09);text-decoration:none;min-height:58px;transition:.25s}
 .socials a:nth-child(3n){border-right:0}
-.socials a:hover{background:rgba(243,239,228,.05);padding-left:12px}
+.socials a:hover{background:rgba(243,239,228,.05)}
 .socials .s-name{font-weight:700}
 .socials .s-handle{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--faint)}
 .socials .arr{color:var(--magenta)}
@@ -591,46 +593,148 @@ footer{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;paddin
 .arch-sub-head .hand{color:var(--amber);font-size:26px;transform:rotate(-1.5deg)}
 .zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
 .zoom img{width:100%}
-figure.creative,figure.hoard,figure.pack{margin:0}
-figure.creative figcaption,figure.hoard figcaption,figure.pack figcaption{display:flex;flex-direction:column;gap:2px;padding:12px 2px 0}
+/* one card system across the whole archive: same border, radius, mount
+   and caption block as the logo tiles, so every piece reads as one sheet */
+figure.creative,figure.hoard,figure.pack{margin:0;border:1px solid rgba(243,239,228,.14);border-radius:14px;overflow:hidden;background:var(--ink2);transition:border-color .25s ease}
+figure.creative:hover,figure.hoard:hover,figure.pack:hover,.logo-tile:hover{border-color:rgba(243,239,228,.34)}
+figure.creative figcaption,figure.hoard figcaption,figure.pack figcaption{display:flex;flex-direction:column;gap:2px;padding:13px 16px 15px}
 figure.creative figcaption b,figure.hoard figcaption b,figure.pack figcaption b{font-size:15px;line-height:1.3}
 figure.creative figcaption span,figure.hoard figcaption span,figure.pack figcaption span{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);line-height:1.5}
+.archive .zoom:focus-visible{outline:2px solid var(--amber);outline-offset:-2px}
 .creative-grid{columns:3;column-gap:22px}
-.creative-grid figure{break-inside:avoid;margin-bottom:30px}
-.creative-grid .zoom{border:1px solid rgba(243,239,228,.14);border-radius:12px;overflow:hidden;background:#0b0914}
+.creative-grid figure{break-inside:avoid;margin-bottom:22px}
+.creative-grid .zoom{overflow:hidden;background:#0b0914}
 .logo-wall{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.logo-tile{margin:0;border:1px solid rgba(243,239,228,.14);border-radius:14px;overflow:hidden;background:var(--ink2)}
-.logo-tile .plate-box{height:168px;display:grid;place-items:center;padding:22px}
+.logo-tile{margin:0;border:1px solid rgba(243,239,228,.14);border-radius:14px;overflow:hidden;background:var(--ink2);transition:border-color .25s ease}
+.logo-tile .plate-box{height:168px;display:grid;place-items:center;padding:22px;overflow:hidden}
+/* each mark sits on its own brand plate, matched to the artwork's own
+   background so no rectangle edge shows: white plates for the white-
+   background logos, cream for transparent dark marks, ink for light
+   marks, forest for Seven */
 .logo-tile .plate-box.paper{background:#f6f1e3}
+.logo-tile .plate-box.white{background:#ffffff}
 .logo-tile .plate-box.ink{background:#0a0817}
 .logo-tile .plate-box.forest{background:#183C32}
-.logo-tile .zoom{cursor:zoom-in}
+.logo-tile .zoom{cursor:zoom-in;height:100%;display:grid;place-items:center}
 .logo-tile img{max-height:124px;width:auto;max-width:100%;margin:0 auto;object-fit:contain}
+/* marks with wide built-in margins on a matched plate scale up so every
+   logo reads at a similar optical size; the plate clips only empty
+   background, never the mark itself */
+.logo-tile img.scale-12{transform:scale(1.2)}
+.logo-tile img.scale-13{transform:scale(1.3)}
+.logo-tile img.scale-17{transform:scale(1.7)}
+/* archive artwork always at full original opacity and colour */
+.archive .zoom img{display:block;opacity:1;filter:none}
+/* the MMU hoarding artwork carries a transparency gradient meant for a
+   white ground; on the dark page it washed out, so it mounts on white */
+.hoard.on-white .zoom{background:#ffffff}
 .logo-tile figcaption{padding:13px 16px 15px;display:flex;flex-direction:column;gap:2px}
 .logo-tile figcaption b{font-size:15px}
 .logo-tile figcaption span{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
-.hoard-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px 22px}
+.hoard-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .hoard-grid .wide{grid-column:1/-1}
-.hoard-grid .zoom{border:1px solid rgba(243,239,228,.14);border-radius:12px;overflow:hidden;background:#0b0914}
-.hoard-grid .tall .zoom img{height:520px;object-fit:contain;background:#0b0914}
+/* plates stretch to the row height and centre the artwork on its mount,
+   so captions line up across a row whatever the artwork's aspect */
+figure.hoard,figure.pack{display:flex;flex-direction:column}
+.hoard-grid .zoom{flex:1;display:grid;align-content:center;overflow:hidden;background:#0b0914}
+.hoard-grid .tall .zoom img{height:520px;width:100%;object-fit:contain}
 .pack-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.pack-grid .zoom{border:1px solid rgba(243,239,228,.14);border-radius:12px;overflow:hidden;background:#f6f1e3}
+.pack-grid .zoom{flex:1;display:grid;align-content:center;overflow:hidden;background:#f6f1e3}
 .arch-plain{margin-top:26px;border:1px dashed rgba(243,239,228,.3);border-radius:12px;padding:18px 20px;color:var(--dim);font-size:15px;max-width:78ch}
 .arch-plain b{color:var(--paper)}
 dialog.lightbox{border:1px solid rgba(243,239,228,.3);border-radius:16px;background:#0b0914;color:var(--paper);padding:18px;max-width:min(920px,94vw);max-height:92vh}
 dialog.lightbox::backdrop{background:rgba(4,3,12,.86)}
-dialog.lightbox img{max-width:100%;max-height:76vh;width:auto;margin:0 auto;object-fit:contain}
+dialog.lightbox img{max-width:100%;max-height:76vh;width:auto;margin:0 auto;object-fit:contain;opacity:1;filter:none}
+dialog.lightbox img.on-white{background:#ffffff}
 dialog.lightbox .lb-cap{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin:14px 44px 2px 2px;line-height:1.6}
 dialog.lightbox .lb-close{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(243,239,228,.35);background:rgba(7,5,18,.85);color:var(--paper);font-size:20px;cursor:pointer}
 @media(max-width:980px){.creative-grid{columns:2}.logo-wall{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:680px){
  .creative-grid{columns:2;column-gap:14px}
+ .creative-grid figure{margin-bottom:14px}
+ .hoard-grid,.pack-grid{gap:14px}
  .logo-wall{grid-template-columns:1fr 1fr;gap:12px}
  .logo-tile .plate-box{height:132px;padding:16px}
+ .logo-tile img{max-height:100px}
  .hoard-grid{grid-template-columns:1fr}
  .hoard-grid .tall .zoom img{height:auto;max-height:560px}
  .pack-grid{grid-template-columns:1fr}
 }
+</style>
+
+<style>
+/* ===== motion layer : transform/opacity only, compositor-friendly.
+   Nothing here repaints per frame: no background-position animation
+   (the photo-filled words stay static), no backdrop blur, no layout
+   properties in transitions. prefers-reduced-motion kills it all via
+   the global rule above; JS effects also check it. ===== */
+.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:80;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--violet),var(--magenta),var(--amber));pointer-events:none}
+.cursor-glow{position:fixed;top:0;left:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;z-index:2;pointer-events:none;opacity:.5;background:radial-gradient(circle,rgba(124,92,255,.20),rgba(224,68,216,.08) 42%,transparent 68%);will-change:transform}
+.ticker{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:13px 0;margin-top:10px}
+.ticker-track{display:flex;width:max-content;animation:tick 26s linear infinite;font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
+.ticker:hover .ticker-track{animation-play-state:paused}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* hero life */
+.bridge{animation:bridgeFloat 5s ease-in-out infinite alternate}
+@keyframes bridgeFloat{from{transform:translate(-50%,-50%)}to{transform:translate(-50%,calc(-50% - 9px))}}
+.portrait{animation:portraitFloat 6s ease-in-out infinite alternate}
+@keyframes portraitFloat{from{transform:rotate(4deg) translateY(0)}to{transform:rotate(2.4deg) translateY(-8px)}}
+.lens img.bg{transform:scale(1.07);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.lens-ctl input{-webkit-appearance:none;appearance:none;background:transparent}
+.lens-ctl input::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--violet-soft),var(--magenta));border-radius:2px}
+.lens-ctl input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-12px;border-radius:50%;background:var(--magenta);border:3px solid var(--paper);cursor:grab;transition:transform .2s}
+.lens-ctl input::-webkit-slider-thumb:hover{transform:scale(1.18)}
+.lens-ctl input::-webkit-slider-thumb:active{cursor:grabbing;transform:scale(1.05)}
+.lens-ctl input::-moz-range-track{height:2px;background:linear-gradient(90deg,var(--violet-soft),var(--magenta))}
+.lens-ctl input::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--magenta);border:3px solid var(--paper);cursor:grab}
+
+/* rail active dot */
+.rail nav a{position:relative}
+.rail nav a::after{content:"";position:absolute;right:0;top:50%;width:6px;height:6px;border-radius:50%;background:var(--accent);transform:translateY(-50%) scale(0);transition:transform .35s cubic-bezier(.2,1.6,.3,1)}
+.rail nav a.on::after{transform:translateY(-50%) scale(1)}
+
+/* cards: lift, tilt (JS) and a shine sweep */
+figure.creative,figure.hoard,figure.pack,.logo-tile{position:relative;transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .25s ease}
+figure.creative.tilting,figure.hoard.tilting,figure.pack.tilting,.logo-tile.tilting{transition:border-color .25s ease;will-change:transform}
+figure.creative::after,figure.hoard::after,figure.pack::after,.logo-tile::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.13) 50%,transparent 58%);transform:translateX(-140%) skewX(-14deg);transition:transform .85s cubic-bezier(.2,.8,.2,1)}
+figure.creative:hover::after,figure.hoard:hover::after,figure.pack:hover::after,.logo-tile:hover::after{transform:translateX(140%) skewX(-14deg)}
+figure.creative .zoom img,figure.hoard .zoom img,figure.pack .zoom img{transition:transform .65s cubic-bezier(.2,.8,.2,1)}
+figure.creative:hover .zoom img,figure.hoard:hover .zoom img,figure.pack:hover .zoom img{transform:scale(1.035)}
+figure.creative figcaption b,figure.hoard figcaption b,figure.pack figcaption b,.logo-tile figcaption b{transition:color .25s}
+figure.creative:hover figcaption b,figure.hoard:hover figcaption b,figure.pack:hover figcaption b,.logo-tile:hover figcaption b{color:var(--amber)}
+
+/* case-study collage + palette + tags micro-motion */
+.collage .over{transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.collage:hover .over{transform:translateY(-7px) rotate(-1.2deg)}
+.collage .stamp{transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.collage:hover .stamp{transform:rotate(11deg) scale(1.06)}
+.sw i{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.sw:hover i{transform:translateY(-4px)}
+.f-tags span{display:inline-block;transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s,color .3s}
+.f-tags span:hover{transform:translateY(-2px);border-color:var(--accent);color:var(--paper)}
+.f-link{transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.f-link:hover{transform:translateX(5px)}
+.spec-row{transition:background .3s}
+.spec-row h3{transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.spec-row:hover{background:rgba(243,239,228,.035)}
+.spec-row:hover h3{transform:translateX(9px)}
+
+/* buttons + socials */
+.btn{position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.2,1.4,.3,1),background .25s,color .25s,border-color .25s}
+.btn:active{transform:scale(.96)}
+.socials .arr{display:inline-block;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.socials a:hover .arr{transform:translate(4px,-4px)}
+.socials .s-name{display:inline-block;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.socials a:hover .s-name{transform:translateX(7px)}
+
+/* lightbox entrance */
+dialog.lightbox[open]{animation:lbIn .38s cubic-bezier(.2,.9,.25,1.15)}
+dialog.lightbox::backdrop{animation:lbFade .3s ease}
+@keyframes lbIn{from{opacity:0;transform:translateY(20px) scale(.955)}to{opacity:1;transform:none}}
+@keyframes lbFade{from{opacity:0}to{opacity:1}}
+dialog.lightbox .lb-close{transition:transform .35s cubic-bezier(.2,.8,.2,1),background .25s}
+dialog.lightbox .lb-close:hover{transform:rotate(90deg);background:var(--magenta)}
 </style>
 
 <!-- ================= ARCHIVE ================= -->
@@ -643,54 +747,54 @@ dialog.lightbox .lb-close{position:absolute;top:10px;right:10px;width:44px;heigh
   <div class="arch-sub reveal">
     <div class="arch-sub-head"><h3>01 · Best <span class="serif">creatives</span></h3><span class="hand">picked, not dumped</span><span class="count">12 frames · social &amp; campaign</span></div>
     <div class="creative-grid">
-<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_20__" data-cap="Maruti Suzuki — Dasara Brezza — Festive campaign carousel · Slide 1 of 4" aria-label="Enlarge: Maruti Suzuki — Dasara Brezza"><img src="__ASSET_21__" alt="Maruti Suzuki — Dasara Brezza — Festive campaign carousel · Slide 1 of 4" loading="lazy"></button><figcaption><b>Maruti Suzuki — Dasara Brezza</b><span>Festive campaign carousel · Slide 1 of 4</span></figcaption></figure>
-<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_22__" data-cap="Lumière Fine Jewelry — Sun-Kissed Savings · summer campaign" aria-label="Enlarge: Lumière Fine Jewelry"><img src="__ASSET_23__" alt="Lumière Fine Jewelry — Sun-Kissed Savings · summer campaign" loading="lazy"></button><figcaption><b>Lumière Fine Jewelry</b><span>Sun-Kissed Savings · summer campaign</span></figcaption></figure>
-<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_24__" data-cap="Nestroots — Black Friday · e-commerce creative" aria-label="Enlarge: Nestroots"><img src="__ASSET_25__" alt="Nestroots — Black Friday · e-commerce creative" loading="lazy"></button><figcaption><b>Nestroots</b><span>Black Friday · e-commerce creative</span></figcaption></figure>
-<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_26__" data-cap="Twimbit — Securing the Future of AI · editorial" aria-label="Enlarge: Twimbit"><img src="__ASSET_27__" alt="Twimbit — Securing the Future of AI · editorial" loading="lazy"></button><figcaption><b>Twimbit</b><span>Securing the Future of AI · editorial</span></figcaption></figure>
-<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_28__" data-cap="The Deep Couture — Wedding Collection · Ranchi" aria-label="Enlarge: The Deep Couture"><img src="__ASSET_29__" alt="The Deep Couture — Wedding Collection · Ranchi" loading="lazy"></button><figcaption><b>The Deep Couture</b><span>Wedding Collection · Ranchi</span></figcaption></figure>
-<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_30__" data-cap="Dantveda Clinic — Doctors' Day · story creative" aria-label="Enlarge: Dantveda Clinic"><img src="__ASSET_31__" alt="Dantveda Clinic — Doctors' Day · story creative" loading="lazy"></button><figcaption><b>Dantveda Clinic</b><span>Doctors' Day · story creative</span></figcaption></figure>
-<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_32__" data-cap="Sanmat × SBI Foundation — SBIF Maatrichhaya · Breastfeeding Week 2025" aria-label="Enlarge: Sanmat × SBI Foundation"><img src="__ASSET_33__" alt="Sanmat × SBI Foundation — SBIF Maatrichhaya · Breastfeeding Week 2025" loading="lazy"></button><figcaption><b>Sanmat × SBI Foundation</b><span>SBIF Maatrichhaya · Breastfeeding Week 2025</span></figcaption></figure>
-<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_34__" data-cap="Sanmat — Nasha Mukt Bharat Abhiyaan · carousel cover" aria-label="Enlarge: Sanmat"><img src="__ASSET_35__" alt="Sanmat — Nasha Mukt Bharat Abhiyaan · carousel cover" loading="lazy"></button><figcaption><b>Sanmat</b><span>Nasha Mukt Bharat Abhiyaan · carousel cover</span></figcaption></figure>
-<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_36__" data-cap="Sanmat — Placement Drive · Mega Skill Center" aria-label="Enlarge: Sanmat"><img src="__ASSET_37__" alt="Sanmat — Placement Drive · Mega Skill Center" loading="lazy"></button><figcaption><b>Sanmat</b><span>Placement Drive · Mega Skill Center</span></figcaption></figure>
-<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_38__" data-cap="Makons Pre-School — Kids Unplugged · admissions, Ranchi" aria-label="Enlarge: Makons Pre-School"><img src="__ASSET_39__" alt="Makons Pre-School — Kids Unplugged · admissions, Ranchi" loading="lazy"></button><figcaption><b>Makons Pre-School</b><span>Kids Unplugged · admissions, Ranchi</span></figcaption></figure>
-<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_40__" data-cap="Rampuria Window Fashion — Designer blinds & curtains · Ranchi" aria-label="Enlarge: Rampuria Window Fashion"><img src="__ASSET_41__" alt="Rampuria Window Fashion — Designer blinds & curtains · Ranchi" loading="lazy"></button><figcaption><b>Rampuria Window Fashion</b><span>Designer blinds & curtains · Ranchi</span></figcaption></figure>
-<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_42__" data-cap="Sukhmani Medical — Pharmacy free-delivery campaign · Ranchi" aria-label="Enlarge: Sukhmani Medical"><img src="__ASSET_43__" alt="Sukhmani Medical — Pharmacy free-delivery campaign · Ranchi" loading="lazy"></button><figcaption><b>Sukhmani Medical</b><span>Pharmacy free-delivery campaign · Ranchi</span></figcaption></figure>
+<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_20__" data-cap="Maruti Suzuki — Dasara Brezza — Festive campaign carousel · Slide 1 of 4" aria-label="Enlarge: Maruti Suzuki — Dasara Brezza"><img src="__ASSET_21__" width="800" height="1000" alt="Maruti Suzuki — Dasara Brezza — Festive campaign carousel · Slide 1 of 4" loading="lazy"></button><figcaption><b>Maruti Suzuki — Dasara Brezza</b><span>Festive campaign carousel · Slide 1 of 4</span></figcaption></figure>
+<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_22__" data-cap="Lumière Fine Jewelry — Sun-Kissed Savings · summer campaign" aria-label="Enlarge: Lumière Fine Jewelry"><img src="__ASSET_23__" width="800" height="1000" alt="Lumière Fine Jewelry — Sun-Kissed Savings · summer campaign" loading="lazy"></button><figcaption><b>Lumière Fine Jewelry</b><span>Sun-Kissed Savings · summer campaign</span></figcaption></figure>
+<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_24__" data-cap="Nestroots — Black Friday · e-commerce creative" aria-label="Enlarge: Nestroots"><img src="__ASSET_25__" width="800" height="800" alt="Nestroots — Black Friday · e-commerce creative" loading="lazy"></button><figcaption><b>Nestroots</b><span>Black Friday · e-commerce creative</span></figcaption></figure>
+<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_26__" data-cap="Twimbit — Securing the Future of AI · editorial" aria-label="Enlarge: Twimbit"><img src="__ASSET_27__" width="800" height="1000" alt="Twimbit — Securing the Future of AI · editorial" loading="lazy"></button><figcaption><b>Twimbit</b><span>Securing the Future of AI · editorial</span></figcaption></figure>
+<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_28__" data-cap="The Deep Couture — Wedding Collection · Ranchi" aria-label="Enlarge: The Deep Couture"><img src="__ASSET_29__" width="800" height="800" alt="The Deep Couture — Wedding Collection · Ranchi" loading="lazy"></button><figcaption><b>The Deep Couture</b><span>Wedding Collection · Ranchi</span></figcaption></figure>
+<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_30__" data-cap="Dantveda Clinic — Doctors' Day · story creative" aria-label="Enlarge: Dantveda Clinic"><img src="__ASSET_31__" width="800" height="1422" alt="Dantveda Clinic — Doctors' Day · story creative" loading="lazy"></button><figcaption><b>Dantveda Clinic</b><span>Doctors' Day · story creative</span></figcaption></figure>
+<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_32__" data-cap="Sanmat × SBI Foundation — SBIF Maatrichhaya · Breastfeeding Week 2025" aria-label="Enlarge: Sanmat × SBI Foundation"><img src="__ASSET_33__" width="800" height="1000" alt="Sanmat × SBI Foundation — SBIF Maatrichhaya · Breastfeeding Week 2025" loading="lazy"></button><figcaption><b>Sanmat × SBI Foundation</b><span>SBIF Maatrichhaya · Breastfeeding Week 2025</span></figcaption></figure>
+<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_34__" data-cap="Sanmat — Nasha Mukt Bharat Abhiyaan · carousel cover" aria-label="Enlarge: Sanmat"><img src="__ASSET_35__" width="576" height="1024" alt="Sanmat — Nasha Mukt Bharat Abhiyaan · carousel cover" loading="lazy"></button><figcaption><b>Sanmat</b><span>Nasha Mukt Bharat Abhiyaan · carousel cover</span></figcaption></figure>
+<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_36__" data-cap="Sanmat — Placement Drive · Mega Skill Center" aria-label="Enlarge: Sanmat"><img src="__ASSET_37__" width="800" height="1000" alt="Sanmat — Placement Drive · Mega Skill Center" loading="lazy"></button><figcaption><b>Sanmat</b><span>Placement Drive · Mega Skill Center</span></figcaption></figure>
+<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_38__" data-cap="Makons Pre-School — Kids Unplugged · admissions, Ranchi" aria-label="Enlarge: Makons Pre-School"><img src="__ASSET_39__" width="800" height="1000" alt="Makons Pre-School — Kids Unplugged · admissions, Ranchi" loading="lazy"></button><figcaption><b>Makons Pre-School</b><span>Kids Unplugged · admissions, Ranchi</span></figcaption></figure>
+<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_40__" data-cap="Rampuria Window Fashion — Designer blinds & curtains · Ranchi" aria-label="Enlarge: Rampuria Window Fashion"><img src="__ASSET_41__" width="800" height="1000" alt="Rampuria Window Fashion — Designer blinds & curtains · Ranchi" loading="lazy"></button><figcaption><b>Rampuria Window Fashion</b><span>Designer blinds & curtains · Ranchi</span></figcaption></figure>
+<figure class="creative"><button type="button" class="zoom" data-full="__ASSET_42__" data-cap="Sukhmani Medical — Pharmacy free-delivery campaign · Ranchi" aria-label="Enlarge: Sukhmani Medical"><img src="__ASSET_43__" width="800" height="800" alt="Sukhmani Medical — Pharmacy free-delivery campaign · Ranchi" loading="lazy"></button><figcaption><b>Sukhmani Medical</b><span>Pharmacy free-delivery campaign · Ranchi</span></figcaption></figure>
 </div></div>
 
   <div class="arch-sub reveal">
     <div class="arch-sub-head"><h3>02 · Every <span class="serif">logo</span></h3><span class="hand">all of them, on one wall</span><span class="count">12 marks &amp; lockups</span></div>
     <div class="logo-wall">
-<figure class="logo-tile"><div class="plate-box ink"><button type="button" class="zoom" data-full="__ASSET_44__" data-cap="Pritam Kumar — Personal two-lens mark" aria-label="Enlarge logo: Pritam Kumar"><img src="__ASSET_45__" alt="Pritam Kumar logo — Personal two-lens mark" loading="lazy"></button></div><figcaption><b>Pritam Kumar</b><span>Personal two-lens mark</span></figcaption></figure>
-<figure class="logo-tile"><div class="plate-box paper"><button type="button" class="zoom" data-full="__ASSET_46__" data-cap="Sanmat — Master brand emblem" aria-label="Enlarge logo: Sanmat"><img src="__ASSET_47__" alt="Sanmat logo — Master brand emblem" loading="lazy"></button></div><figcaption><b>Sanmat</b><span>Master brand emblem</span></figcaption></figure>
-<figure class="logo-tile"><div class="plate-box ink"><button type="button" class="zoom" data-full="__ASSET_48__" data-cap="SSNMR — Nursing & medical research seal" aria-label="Enlarge logo: SSNMR"><img src="__ASSET_49__" alt="SSNMR logo — Nursing & medical research seal" loading="lazy"></button></div><figcaption><b>SSNMR</b><span>Nursing & medical research seal</span></figcaption></figure>
-<figure class="logo-tile"><div class="plate-box ink"><button type="button" class="zoom" data-full="__ASSET_50__" data-cap="Spotlight — Sanmat Podcast insignia" aria-label="Enlarge logo: Spotlight"><img src="__ASSET_51__" alt="Spotlight logo — Sanmat Podcast insignia" loading="lazy"></button></div><figcaption><b>Spotlight</b><span>Sanmat Podcast insignia</span></figcaption></figure>
-<figure class="logo-tile"><div class="plate-box paper"><button type="button" class="zoom" data-full="__ASSET_52__" data-cap="Dantveda Clinic — Brand insignia" aria-label="Enlarge logo: Dantveda Clinic"><img src="__ASSET_53__" alt="Dantveda Clinic logo — Brand insignia" loading="lazy"></button></div><figcaption><b>Dantveda Clinic</b><span>Brand insignia</span></figcaption></figure>
-<figure class="logo-tile"><div class="plate-box ink"><button type="button" class="zoom" data-full="__ASSET_54__" data-cap="Dantveda Clinic — Horizontal lockup" aria-label="Enlarge logo: Dantveda Clinic"><img src="__ASSET_55__" alt="Dantveda Clinic logo — Horizontal lockup" loading="lazy"></button></div><figcaption><b>Dantveda Clinic</b><span>Horizontal lockup</span></figcaption></figure>
-<figure class="logo-tile"><div class="plate-box forest"><button type="button" class="zoom" data-full="__ASSET_56__" data-cap="Seven: The Café — Geometric 7 emblem" aria-label="Enlarge logo: Seven: The Café"><img src="__ASSET_57__" alt="Seven: The Café logo — Geometric 7 emblem" loading="lazy"></button></div><figcaption><b>Seven: The Café</b><span>Geometric 7 emblem</span></figcaption></figure>
-<figure class="logo-tile"><div class="plate-box forest"><button type="button" class="zoom" data-full="__ASSET_58__" data-cap="Seven: The Café — Forest-green wordmark" aria-label="Enlarge logo: Seven: The Café"><img src="__ASSET_59__" alt="Seven: The Café logo — Forest-green wordmark" loading="lazy"></button></div><figcaption><b>Seven: The Café</b><span>Forest-green wordmark</span></figcaption></figure>
-<figure class="logo-tile"><div class="plate-box paper"><button type="button" class="zoom" data-full="__ASSET_60__" data-cap="Seven: The Café — Light-mode wordmark" aria-label="Enlarge logo: Seven: The Café"><img src="__ASSET_61__" alt="Seven: The Café logo — Light-mode wordmark" loading="lazy"></button></div><figcaption><b>Seven: The Café</b><span>Light-mode wordmark</span></figcaption></figure>
-<figure class="logo-tile"><div class="plate-box paper"><button type="button" class="zoom" data-full="__ASSET_62__" data-cap="Creatiwise — Geometric knight logomark" aria-label="Enlarge logo: Creatiwise"><img src="__ASSET_63__" alt="Creatiwise logo — Geometric knight logomark" loading="lazy"></button></div><figcaption><b>Creatiwise</b><span>Geometric knight logomark</span></figcaption></figure>
-<figure class="logo-tile"><div class="plate-box paper"><button type="button" class="zoom" data-full="__ASSET_64__" data-cap="SURUD — Community & inclusivity emblem" aria-label="Enlarge logo: SURUD"><img src="__ASSET_65__" alt="SURUD logo — Community & inclusivity emblem" loading="lazy"></button></div><figcaption><b>SURUD</b><span>Community & inclusivity emblem</span></figcaption></figure>
-<figure class="logo-tile"><div class="plate-box paper"><button type="button" class="zoom" data-full="__ASSET_66__" data-cap="Elevate Home — Brand identity mark" aria-label="Enlarge logo: Elevate Home"><img src="__ASSET_67__" alt="Elevate Home logo — Brand identity mark" loading="lazy"></button></div><figcaption><b>Elevate Home</b><span>Brand identity mark</span></figcaption></figure>
+<figure class="logo-tile"><div class="plate-box ink"><button type="button" class="zoom" data-full="__ASSET_44__" data-cap="Pritam Kumar — Personal two-lens mark" aria-label="Enlarge logo: Pritam Kumar"><img src="__ASSET_45__" width="805" height="620" alt="Pritam Kumar logo — Personal two-lens mark" loading="lazy"></button></div><figcaption><b>Pritam Kumar</b><span>Personal two-lens mark</span></figcaption></figure>
+<figure class="logo-tile"><div class="plate-box white"><button type="button" class="zoom" data-full="__ASSET_46__" data-cap="Sanmat — Master brand emblem" aria-label="Enlarge logo: Sanmat"><img class="scale-12" src="__ASSET_47__" width="800" height="927" alt="Sanmat logo — Master brand emblem" loading="lazy"></button></div><figcaption><b>Sanmat</b><span>Master brand emblem</span></figcaption></figure>
+<figure class="logo-tile"><div class="plate-box ink"><button type="button" class="zoom" data-full="__ASSET_48__" data-cap="SSNMR — Nursing & medical research seal" aria-label="Enlarge logo: SSNMR"><img src="__ASSET_49__" width="800" height="798" alt="SSNMR logo — Nursing & medical research seal" loading="lazy"></button></div><figcaption><b>SSNMR</b><span>Nursing & medical research seal</span></figcaption></figure>
+<figure class="logo-tile"><div class="plate-box ink"><button type="button" class="zoom" data-full="__ASSET_50__" data-cap="Spotlight — Sanmat Podcast insignia" aria-label="Enlarge logo: Spotlight"><img src="__ASSET_51__" width="800" height="800" alt="Spotlight logo — Sanmat Podcast insignia" loading="lazy"></button></div><figcaption><b>Spotlight</b><span>Sanmat Podcast insignia</span></figcaption></figure>
+<figure class="logo-tile"><div class="plate-box white"><button type="button" class="zoom" data-full="__ASSET_52__" data-cap="Dantveda Clinic — Brand insignia" aria-label="Enlarge logo: Dantveda Clinic"><img src="__ASSET_53__" width="800" height="838" alt="Dantveda Clinic logo — Brand insignia" loading="lazy"></button></div><figcaption><b>Dantveda Clinic</b><span>Brand insignia</span></figcaption></figure>
+<figure class="logo-tile"><div class="plate-box ink"><button type="button" class="zoom" data-full="__ASSET_54__" data-cap="Dantveda Clinic — Horizontal lockup" aria-label="Enlarge logo: Dantveda Clinic"><img src="__ASSET_55__" width="800" height="275" alt="Dantveda Clinic logo — Horizontal lockup" loading="lazy"></button></div><figcaption><b>Dantveda Clinic</b><span>Horizontal lockup</span></figcaption></figure>
+<figure class="logo-tile"><div class="plate-box forest"><button type="button" class="zoom" data-full="__ASSET_56__" data-cap="Seven: The Café — Geometric 7 emblem" aria-label="Enlarge logo: Seven: The Café"><img class="scale-13" src="__ASSET_57__" width="800" height="800" alt="Seven: The Café logo — Geometric 7 emblem" loading="lazy"></button></div><figcaption><b>Seven: The Café</b><span>Geometric 7 emblem</span></figcaption></figure>
+<figure class="logo-tile"><div class="plate-box forest"><button type="button" class="zoom" data-full="__ASSET_58__" data-cap="Seven: The Café — Forest-green wordmark" aria-label="Enlarge logo: Seven: The Café"><img class="scale-17" src="__ASSET_59__" width="800" height="800" alt="Seven: The Café logo — Forest-green wordmark" loading="lazy"></button></div><figcaption><b>Seven: The Café</b><span>Forest-green wordmark</span></figcaption></figure>
+<figure class="logo-tile"><div class="plate-box paper"><button type="button" class="zoom" data-plate="white" data-full="__ASSET_60__" data-cap="Seven: The Café — Light-mode wordmark" aria-label="Enlarge logo: Seven: The Café"><img src="__ASSET_61__" width="800" height="266" alt="Seven: The Café logo — Light-mode wordmark" loading="lazy"></button></div><figcaption><b>Seven: The Café</b><span>Light-mode wordmark</span></figcaption></figure>
+<figure class="logo-tile"><div class="plate-box white"><button type="button" class="zoom" data-full="__ASSET_62__" data-cap="Creatiwise — Geometric knight logomark" aria-label="Enlarge logo: Creatiwise"><img src="__ASSET_63__" width="800" height="800" alt="Creatiwise logo — Geometric knight logomark" loading="lazy"></button></div><figcaption><b>Creatiwise</b><span>Geometric knight logomark</span></figcaption></figure>
+<figure class="logo-tile"><div class="plate-box white"><button type="button" class="zoom" data-full="__ASSET_64__" data-cap="SURUD — Community & inclusivity emblem" aria-label="Enlarge logo: SURUD"><img class="scale-17" src="__ASSET_65__" width="800" height="800" alt="SURUD logo — Community & inclusivity emblem" loading="lazy"></button></div><figcaption><b>SURUD</b><span>Community & inclusivity emblem</span></figcaption></figure>
+<figure class="logo-tile"><div class="plate-box paper"><button type="button" class="zoom" data-plate="white" data-full="__ASSET_66__" data-cap="Elevate Home — Brand identity mark" aria-label="Enlarge logo: Elevate Home"><img src="__ASSET_67__" width="800" height="391" alt="Elevate Home logo — Brand identity mark" loading="lazy"></button></div><figcaption><b>Elevate Home</b><span>Brand identity mark</span></figcaption></figure>
 </div></div>
 
   <div class="arch-sub reveal">
     <div class="arch-sub-head"><h3>03 · <span class="serif">Hoardings</span></h3><span class="hand">designed to be read at 60 km/h</span><span class="count">6 outdoor &amp; signage pieces</span></div>
     <div class="hoard-grid">
-<figure class="hoard wide"><button type="button" class="zoom" data-full="__ASSET_68__" data-cap="Sanmat — MMU mega billboard — Highway hoarding, landscape · Mobile Medical Unit launch" aria-label="Enlarge: Sanmat — MMU mega billboard"><img src="__ASSET_69__" alt="Sanmat — MMU mega billboard — Highway hoarding, landscape · Mobile Medical Unit launch" loading="lazy"></button><figcaption><b>Sanmat — MMU mega billboard</b><span>Highway hoarding, landscape · Mobile Medical Unit launch</span></figcaption></figure>
-<figure class="hoard half"><button type="button" class="zoom" data-full="__ASSET_70__" data-cap="Sanmat — Shibu Soren tribute — Outdoor tribute hoarding" aria-label="Enlarge: Sanmat — Shibu Soren tribute"><img src="__ASSET_71__" alt="Sanmat — Shibu Soren tribute — Outdoor tribute hoarding" loading="lazy"></button><figcaption><b>Sanmat — Shibu Soren tribute</b><span>Outdoor tribute hoarding</span></figcaption></figure>
-<figure class="hoard half tall"><button type="button" class="zoom" data-full="__ASSET_72__" data-cap="Harihar Singh (Sand Singh) — Highway cantilever billboard, lit at night" aria-label="Enlarge: Harihar Singh (Sand Singh)"><img src="__ASSET_73__" alt="Harihar Singh (Sand Singh) — Highway cantilever billboard, lit at night" loading="lazy"></button><figcaption><b>Harihar Singh (Sand Singh)</b><span>Highway cantilever billboard, lit at night</span></figcaption></figure>
-<figure class="hoard half tall"><button type="button" class="zoom" data-full="__ASSET_74__" data-cap="Sanmat — MMU billboard — Vertical highway format" aria-label="Enlarge: Sanmat — MMU billboard"><img src="__ASSET_75__" alt="Sanmat — MMU billboard — Vertical highway format" loading="lazy"></button><figcaption><b>Sanmat — MMU billboard</b><span>Vertical highway format</span></figcaption></figure>
-<figure class="hoard half"><button type="button" class="zoom" data-full="__ASSET_76__" data-cap="Sanmat — Studio social-media wall & backdrop" aria-label="Enlarge: Sanmat"><img src="__ASSET_77__" alt="Sanmat — Studio social-media wall & backdrop" loading="lazy"></button><figcaption><b>Sanmat</b><span>Studio social-media wall & backdrop</span></figcaption></figure>
-<figure class="hoard wide"><button type="button" class="zoom" data-full="__ASSET_78__" data-cap="Dantveda Clinic — 80-inch exterior acrylic nameboard artwork" aria-label="Enlarge: Dantveda Clinic"><img src="__ASSET_79__" alt="Dantveda Clinic — 80-inch exterior acrylic nameboard artwork" loading="lazy"></button><figcaption><b>Dantveda Clinic</b><span>80-inch exterior acrylic nameboard artwork</span></figcaption></figure>
+<figure class="hoard wide on-white"><button type="button" class="zoom" data-plate="white" data-full="__ASSET_68__" data-cap="Sanmat — MMU mega billboard — Highway hoarding, landscape · Mobile Medical Unit launch" aria-label="Enlarge: Sanmat — MMU mega billboard"><img src="__ASSET_69__" width="1100" height="756" alt="Sanmat — MMU mega billboard — Highway hoarding, landscape · Mobile Medical Unit launch" loading="lazy"></button><figcaption><b>Sanmat — MMU mega billboard</b><span>Highway hoarding, landscape · Mobile Medical Unit launch</span></figcaption></figure>
+<figure class="hoard half"><button type="button" class="zoom" data-full="__ASSET_70__" data-cap="Sanmat — Shibu Soren tribute — Outdoor tribute hoarding" aria-label="Enlarge: Sanmat — Shibu Soren tribute"><img src="__ASSET_71__" width="1100" height="552" alt="Sanmat — Shibu Soren tribute — Outdoor tribute hoarding" loading="lazy"></button><figcaption><b>Sanmat — Shibu Soren tribute</b><span>Outdoor tribute hoarding</span></figcaption></figure>
+<figure class="hoard half tall"><button type="button" class="zoom" data-full="__ASSET_72__" data-cap="Harihar Singh (Sand Singh) — Highway cantilever billboard, lit at night" aria-label="Enlarge: Harihar Singh (Sand Singh)"><img src="__ASSET_73__" width="768" height="1024" alt="Harihar Singh (Sand Singh) — Highway cantilever billboard, lit at night" loading="lazy"></button><figcaption><b>Harihar Singh (Sand Singh)</b><span>Highway cantilever billboard, lit at night</span></figcaption></figure>
+<figure class="hoard half tall"><button type="button" class="zoom" data-full="__ASSET_74__" data-cap="Sanmat — MMU billboard — Vertical highway format" aria-label="Enlarge: Sanmat — MMU billboard"><img src="__ASSET_75__" width="1024" height="1927" alt="Sanmat — MMU billboard — Vertical highway format" loading="lazy"></button><figcaption><b>Sanmat — MMU billboard</b><span>Vertical highway format</span></figcaption></figure>
+<figure class="hoard half"><button type="button" class="zoom" data-full="__ASSET_76__" data-cap="Sanmat — Studio social-media wall & backdrop" aria-label="Enlarge: Sanmat"><img src="__ASSET_77__" width="1024" height="575" alt="Sanmat — Studio social-media wall & backdrop" loading="lazy"></button><figcaption><b>Sanmat</b><span>Studio social-media wall & backdrop</span></figcaption></figure>
+<figure class="hoard wide"><button type="button" class="zoom" data-full="__ASSET_78__" data-cap="Dantveda Clinic — 80-inch exterior acrylic nameboard artwork" aria-label="Enlarge: Dantveda Clinic"><img src="__ASSET_79__" width="1024" height="294" alt="Dantveda Clinic — 80-inch exterior acrylic nameboard artwork" loading="lazy"></button><figcaption><b>Dantveda Clinic</b><span>80-inch exterior acrylic nameboard artwork</span></figcaption></figure>
 </div></div>
 
   <div class="arch-sub reveal">
     <div class="arch-sub-head"><h3>04 · <span class="serif">Packaging</span></h3><span class="hand">the shelf is a hoarding too</span><span class="count">3 pack layouts in the catalogue</span></div>
     <div class="pack-grid">
-<figure class="pack"><button type="button" class="zoom" data-full="__ASSET_80__" data-cap="Sri Hari — Chaat Masala — Packaging dieline, English / Hindi faces" aria-label="Enlarge: Sri Hari — Chaat Masala"><img src="__ASSET_81__" alt="Sri Hari — Chaat Masala — Packaging dieline, English / Hindi faces" loading="lazy"></button><figcaption><b>Sri Hari — Chaat Masala</b><span>Packaging dieline, English / Hindi faces</span></figcaption></figure>
-<figure class="pack"><button type="button" class="zoom" data-full="__ASSET_82__" data-cap="Sri Hari — Chaat Masala — Full box layout with side panels" aria-label="Enlarge: Sri Hari — Chaat Masala"><img src="__ASSET_83__" alt="Sri Hari — Chaat Masala — Full box layout with side panels" loading="lazy"></button><figcaption><b>Sri Hari — Chaat Masala</b><span>Full box layout with side panels</span></figcaption></figure>
-<figure class="pack"><button type="button" class="zoom" data-full="__ASSET_84__" data-cap="Nazar Suraksha Chakra — Box packaging layout" aria-label="Enlarge: Nazar Suraksha Chakra"><img src="__ASSET_85__" alt="Nazar Suraksha Chakra — Box packaging layout" loading="lazy"></button><figcaption><b>Nazar Suraksha Chakra</b><span>Box packaging layout</span></figcaption></figure>
+<figure class="pack"><button type="button" class="zoom" data-full="__ASSET_80__" data-cap="Sri Hari — Chaat Masala — Packaging dieline, English / Hindi faces" aria-label="Enlarge: Sri Hari — Chaat Masala"><img src="__ASSET_81__" width="800" height="591" alt="Sri Hari — Chaat Masala — Packaging dieline, English / Hindi faces" loading="lazy"></button><figcaption><b>Sri Hari — Chaat Masala</b><span>Packaging dieline, English / Hindi faces</span></figcaption></figure>
+<figure class="pack"><button type="button" class="zoom" data-full="__ASSET_82__" data-cap="Sri Hari — Chaat Masala — Full box layout with side panels" aria-label="Enlarge: Sri Hari — Chaat Masala"><img src="__ASSET_83__" width="800" height="652" alt="Sri Hari — Chaat Masala — Full box layout with side panels" loading="lazy"></button><figcaption><b>Sri Hari — Chaat Masala</b><span>Full box layout with side panels</span></figcaption></figure>
+<figure class="pack"><button type="button" class="zoom" data-full="__ASSET_84__" data-cap="Nazar Suraksha Chakra — Box packaging layout" aria-label="Enlarge: Nazar Suraksha Chakra"><img src="__ASSET_85__" width="800" height="600" alt="Nazar Suraksha Chakra — Box packaging layout" loading="lazy"></button><figcaption><b>Nazar Suraksha Chakra</b><span>Box packaging layout</span></figcaption></figure>
 
     </div>
     <p class="arch-plain">Plainly: these three are the packaging layouts in my catalogue today. <b>Clove</b> (luxury candles — naming done, packaging in progress) and <b>The Roaming Bean Café</b> (coffee-bag and takeaway exploration) don’t have final artwork files yet, so they’re named here instead of dressed up with stock.</p>
@@ -756,29 +860,29 @@ dialog.lightbox .lb-close{position:absolute;top:10px;right:10px;width:44px;heigh
   <div class="sheet reveal">
     <div class="sheet-grid">
       <figure class="shot">
-        <img src="__ASSET_86__" alt="Mountains with snow and a frozen foreground — photograph by Pritam Kumar" loading="lazy">
+        <img src="__ASSET_86__" width="1080" height="1702" alt="Mountains with snow and a frozen foreground — photograph by Pritam Kumar" loading="lazy">
         <figcaption><b>where the snow keeps the light</b><a class="credit" href="https://unsplash.com/photos/mountains-with-snow-and-a-frozen-foreground-Vi2_gaqKJtg?utm_source=pritamxdesign&utm_medium=referral" target="_blank" rel="noopener">Unsplash ↗</a></figcaption>
       </figure>
       <figure class="shot">
-        <img src="__ASSET_87__" alt="Seven, Pritam's white Triumph Speed 400, parked on a quiet roadside in Varanasi after dark — photograph by Pritam Kumar" loading="lazy">
+        <img src="__ASSET_87__" width="1080" height="1440" alt="Seven, Pritam's white Triumph Speed 400, parked on a quiet roadside in Varanasi after dark — photograph by Pritam Kumar" loading="lazy">
         <figcaption><b>Seven, after dark</b><a class="credit" href="https://unsplash.com/photos/t_b-RVM04yc?utm_source=pritamxdesign&utm_medium=referral" target="_blank" rel="noopener">Unsplash ↗</a></figcaption>
       </figure>
       <figure class="shot">
-        <img src="__ASSET_88__" alt="People watch boats on the water at dusk under a violet sky — photograph by Pritam Kumar" loading="lazy">
+        <img src="__ASSET_88__" width="1080" height="1789" alt="People watch boats on the water at dusk under a violet sky — photograph by Pritam Kumar" loading="lazy">
         <figcaption><b>dusk, doing its own design</b><a class="credit" href="https://unsplash.com/photos/people-watch-boats-on-the-water-at-dusk-5qo3KdkDXiI?utm_source=pritamxdesign&utm_medium=referral" target="_blank" rel="noopener">Unsplash ↗</a></figcaption>
       </figure>
     </div>
     <div class="sheet-grid more">
       <figure class="shot">
-        <img src="__ASSET_89__" alt="A hill town spread over green slopes beneath a distant snow range — photograph by Pritam Kumar" loading="lazy">
+        <img src="__ASSET_89__" width="1080" height="810" alt="A hill town spread over green slopes beneath a distant snow range — photograph by Pritam Kumar" loading="lazy">
         <figcaption><b>the hills, inhabited</b><a class="credit" href="https://unsplash.com/photos/9lB1TovFw_4?utm_source=pritamxdesign&utm_medium=referral" target="_blank" rel="noopener">Unsplash ↗</a></figcaption>
       </figure>
       <figure class="shot">
-        <img src="__ASSET_90__" alt="An empty, illuminated train station at night — photograph by Pritam Kumar" loading="lazy">
+        <img src="__ASSET_90__" width="1080" height="1411" alt="An empty, illuminated train station at night — photograph by Pritam Kumar" loading="lazy">
         <figcaption><b>last train energy</b><a class="credit" href="https://unsplash.com/photos/an-empty-illuminated-train-station-at-night-lLN5WoGt2Pk?utm_source=pritamxdesign&utm_medium=referral" target="_blank" rel="noopener">Unsplash ↗</a></figcaption>
       </figure>
       <figure class="shot">
-        <img src="__ASSET_91__" alt="A lit roadside stop sign under a heavy dusk sky — photograph by Pritam Kumar" loading="lazy">
+        <img src="__ASSET_91__" width="1080" height="1440" alt="A lit roadside stop sign under a heavy dusk sky — photograph by Pritam Kumar" loading="lazy">
         <figcaption><b>somewhere on the way home</b><a class="credit" href="https://unsplash.com/photos/qYXCY46Okwc?utm_source=pritamxdesign&utm_medium=referral" target="_blank" rel="noopener">Unsplash ↗</a></figcaption>
       </figure>
     </div>
@@ -826,7 +930,7 @@ dialog.lightbox .lb-close{position:absolute;top:10px;right:10px;width:44px;heigh
 
 <!-- ================= CONTACT ================= -->
 <section class="contact" id="contact">
-  <img class="mark-big reveal" src="__ASSET_92__" alt="Pritam's two-lens logo — violet day lens, magenta night lens">
+  <img class="mark-big reveal" src="__ASSET_92__" width="805" height="620" alt="Pritam's two-lens logo — violet day lens, magenta night lens">
   <h2 class="reveal">Look through<br><span class="serif">both lenses.</span></h2>
   <p class="hand reveal">have a brand to build before dark?</p>
   <div class="mail-row reveal">
@@ -891,11 +995,23 @@ dialog.lightbox .lb-close{position:absolute;top:10px;right:10px;width:44px;heigh
       coordsQueued = true;
       requestAnimationFrame(function(){
         coordsQueued = false;
-        var text = "x "+String(lastX).padStart(4,"0")+" · y "+String(lastY + Math.round(window.scrollY)).padStart(4,"0");
+        var text = "x "+String(Math.round(lastX)).padStart(4,"0")+" · y "+String(Math.round(lastY + window.scrollY)).padStart(4,"0");
         if(text !== lastCoords){ lastCoords = text; coords.textContent = text; }
       });
     }, {passive:true});
   }
+
+  /* stagger: archive pieces, socials and spec rows reveal one by one
+     instead of as one block; the sub-section wrapper no longer reveals */
+  document.querySelectorAll(".arch-sub.reveal").forEach(function(el){ el.classList.remove("reveal"); });
+  [".arch-sub-head", ".creative-grid figure", ".logo-wall .logo-tile",
+   ".hoard-grid figure", ".pack-grid figure", ".socials a", ".spec-row",
+   ".hero-foot > div", ".shot"].forEach(function(sel){
+    document.querySelectorAll(sel).forEach(function(el, i){
+      el.classList.add("reveal");
+      el.style.setProperty("--d", ((i % 4) * 70) + "ms");
+    });
+  });
 
   /* reveal + accent worlds + rail state */
   var revealEls = document.querySelectorAll(".reveal");
@@ -984,6 +1100,7 @@ dialog.lightbox .lb-close{position:absolute;top:10px;right:10px;width:44px;heigh
     document.querySelectorAll(".zoom").forEach(function(btn){
       btn.addEventListener("click", function(){
         lbImg.src = btn.getAttribute("data-full");
+        lbImg.classList.toggle("on-white", btn.getAttribute("data-plate") === "white");
         lbImg.alt = btn.getAttribute("data-cap") || "";
         lbCap.textContent = btn.getAttribute("data-cap") || "";
         lb.showModal();
@@ -991,6 +1108,110 @@ dialog.lightbox .lb-close{position:absolute;top:10px;right:10px;width:44px;heigh
     });
     document.getElementById("lbClose").addEventListener("click", function(){ lb.close(); });
     lb.addEventListener("click", function(e){ if(e.target === lb) lb.close(); });
+  }
+
+  /* ===== motion layer: every handler is rAF-coalesced and writes only
+     transform/opacity, so exploring the page never triggers repaint
+     storms or the flicker the photo-filled words once had ===== */
+  var finePointer = window.matchMedia("(pointer:fine)").matches;
+
+  /* scroll progress */
+  var progress = document.createElement("div");
+  progress.className = "progress";
+  progress.setAttribute("aria-hidden", "true");
+  document.body.appendChild(progress);
+  var progQueued = false;
+  function paintProgress(){
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+    progress.style.transform = "scaleX(" + p + ")";
+  }
+  window.addEventListener("scroll", function(){
+    if(progQueued) return;
+    progQueued = true;
+    requestAnimationFrame(function(){ progQueued = false; paintProgress(); });
+  }, {passive:true});
+  paintProgress();
+
+  if(finePointer && !reduced){
+    /* cursor glow that trails the pointer with a soft lag */
+    var glow = document.createElement("div");
+    glow.className = "cursor-glow";
+    glow.setAttribute("aria-hidden", "true");
+    document.body.appendChild(glow);
+    var gx = -600, gy = -600, tx = -600, ty = -600, glowRaf = null;
+    function glowStep(){
+      gx += (tx - gx) * 0.085;
+      gy += (ty - gy) * 0.085;
+      glow.style.transform = "translate3d(" + gx + "px," + gy + "px,0)";
+      if(Math.abs(tx - gx) > 0.4 || Math.abs(ty - gy) > 0.4){
+        glowRaf = requestAnimationFrame(glowStep);
+      } else { glowRaf = null; }
+    }
+    document.addEventListener("pointermove", function(e){
+      tx = e.clientX; ty = e.clientY;
+      if(!glowRaf) glowRaf = requestAnimationFrame(glowStep);
+    }, {passive:true});
+
+    /* tilt + lift on archive cards and logo tiles */
+    document.querySelectorAll("figure.creative, figure.hoard, figure.pack, .logo-tile").forEach(function(card){
+      var rect = null, raf = null, px = 0, py = 0;
+      card.addEventListener("pointerenter", function(){
+        rect = card.getBoundingClientRect();
+        card.classList.add("tilting");
+      });
+      card.addEventListener("pointermove", function(e){
+        if(!rect) rect = card.getBoundingClientRect();
+        px = (e.clientX - rect.left) / rect.width - 0.5;
+        py = (e.clientY - rect.top) / rect.height - 0.5;
+        if(raf) return;
+        raf = requestAnimationFrame(function(){
+          raf = null;
+          card.style.transform = "perspective(900px) rotateX(" + (-py * 5).toFixed(2) +
+            "deg) rotateY(" + (px * 6).toFixed(2) + "deg) translateY(-4px)";
+        });
+      }, {passive:true});
+      card.addEventListener("pointerleave", function(){
+        rect = null;
+        card.classList.remove("tilting");
+        card.style.transform = "";
+      });
+    });
+
+    /* magnetic buttons */
+    document.querySelectorAll(".btn").forEach(function(btn){
+      var raf = null, mx = 0, my = 0;
+      btn.addEventListener("pointermove", function(e){
+        var r = btn.getBoundingClientRect();
+        mx = (e.clientX - r.left - r.width / 2) * 0.22;
+        my = (e.clientY - r.top - r.height / 2) * 0.32;
+        if(raf) return;
+        raf = requestAnimationFrame(function(){
+          raf = null;
+          btn.style.transform = "translate(" + mx.toFixed(1) + "px," + my.toFixed(1) + "px)";
+        });
+      }, {passive:true});
+      btn.addEventListener("pointerleave", function(){ btn.style.transform = ""; });
+    });
+
+    /* hero lenses drift against the pointer, day and night in opposition */
+    var lensImgs = lenses.querySelectorAll("img.bg");
+    var lensRaf = null, lx = 0, ly = 0;
+    lenses.addEventListener("pointermove", function(e){
+      var r = lenses.getBoundingClientRect();
+      lx = (e.clientX - r.left) / r.width - 0.5;
+      ly = (e.clientY - r.top) / r.height - 0.5;
+      if(lensRaf) return;
+      lensRaf = requestAnimationFrame(function(){
+        lensRaf = null;
+        lensImgs[0].style.transform = "scale(1.07) translate(" + (lx * -14).toFixed(1) + "px," + (ly * -8).toFixed(1) + "px)";
+        lensImgs[1].style.transform = "scale(1.07) translate(" + (lx * 14).toFixed(1) + "px," + (ly * 8).toFixed(1) + "px)";
+      });
+    }, {passive:true});
+    lenses.addEventListener("pointerleave", function(){
+      lensImgs[0].style.transform = "";
+      lensImgs[1].style.transform = "";
+    });
   }
 
   /* copy email */
